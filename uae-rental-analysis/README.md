@@ -149,9 +149,9 @@ jupyter
 
 ## 👤 Author
 
-**[Your Name]**  
-📍 UAE | 📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+Hasna Hussain
+📍 UAE | 📧 hasnahussain217@gmail.com.com  
+🔗 [LinkedIn](www.linkedin.com/in/hasna-hussain-29a631221) | [GitHub](https://github.com/hasnahussain)
 
 ---
 
