@@ -1,0 +1,1501 @@
+Emirate,Area,Property_Type,Bedrooms,Bathrooms,Size_SqFt,Furnishing,Annual_Rent_AED,Monthly_Rent_AED,Rent_Per_SqFt_AED,Cheques_Per_Year,Amenities_Score,Year_Listed
+Dubai,Al Nahda,Villa,4,4,4138,Unfurnished,299879,24989,72.47,12,5,2023
+Abu Dhabi,Saadiyat Island,2BR,2,3,1491,Semi-Furnished,146811,12234,98.46,1,6,2023
+Dubai,Bur Dubai,2BR,2,3,1058,Furnished,204718,17059,193.5,2,6,2023
+Dubai,Business Bay,2BR,2,2,1319,Unfurnished,152435,12702,115.57,1,9,2025
+Dubai,Bur Dubai,Villa,5,6,3863,Semi-Furnished,440610,36717,114.06,4,7,2023
+Dubai,Downtown Dubai,1BR,1,2,703,Unfurnished,58943,4911,83.84,4,9,2023
+Dubai,JVC,1BR,1,1,920,Unfurnished,118757,9896,129.08,1,8,2024
+Dubai,Deira,1BR,1,1,901,Furnished,87711,7309,97.35,1,7,2024
+Ras Al Khaimah,RAK City Centre,2BR,2,2,1138,Furnished,39899,3324,35.06,4,5,2025
+Dubai,DIFC,1BR,1,1,917,Semi-Furnished,112613,9384,122.81,4,9,2023
+Abu Dhabi,Saadiyat Island,2BR,2,2,1226,Unfurnished,99538,8294,81.19,4,3,2025
+Dubai,Al Nahda,1BR,1,1,691,Unfurnished,108640,9053,157.22,2,9,2023
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,3,1170,Unfurnished,146910,12242,125.56,1,9,2025
+Dubai,DIFC,3BR,3,4,1427,Semi-Furnished,251533,20961,176.27,1,4,2024
+Dubai,Dubai Marina,3BR,3,3,2032,Unfurnished,258376,21531,127.15,2,8,2024
+Dubai,Business Bay,1BR,1,2,809,Furnished,78826,6568,97.44,1,3,2024
+Dubai,Business Bay,2BR,2,2,1439,Furnished,124963,10413,86.84,2,4,2024
+Dubai,Dubai Marina,1BR,1,2,702,Unfurnished,115818,9651,164.98,4,9,2024
+Sharjah,Al Qasimia,1BR,1,1,889,Semi-Furnished,46530,3877,52.34,4,8,2024
+Sharjah,Al Majaz,1BR,1,2,796,Unfurnished,31546,2628,39.63,12,9,2025
+Dubai,DIFC,1BR,1,1,947,Semi-Furnished,107126,8927,113.12,12,4,2025
+Dubai,Dubai Marina,1BR,1,1,686,Semi-Furnished,97850,8154,142.64,4,5,2024
+Sharjah,Al Nahda,3BR,3,4,2024,Semi-Furnished,70542,5878,34.85,2,5,2024
+Ajman,Al Rashidiya,Villa,3,4,3456,Furnished,117271,9772,33.93,2,3,2025
+Dubai,Palm Jumeirah,1BR,1,2,777,Unfurnished,101214,8434,130.26,2,5,2023
+Dubai,Al Barsha,2BR,2,2,1263,Unfurnished,88436,7369,70.02,2,8,2025
+Abu Dhabi,Al Muroor,3BR,3,4,1915,Unfurnished,150764,12563,78.73,12,3,2024
+Dubai,Al Barsha,1BR,1,1,686,Unfurnished,102202,8516,148.98,12,9,2024
+Sharjah,Al Qasimia,1BR,1,2,905,Semi-Furnished,29373,2447,32.46,12,4,2024
+Abu Dhabi,Khalifa City,2BR,2,2,1150,Unfurnished,147991,12332,128.69,1,4,2024
+Sharjah,Al Qasimia,Studio,0,1,448,Semi-Furnished,22891,1907,51.1,2,6,2024
+Dubai,Dubai Marina,2BR,2,3,1399,Unfurnished,162575,13547,116.21,2,9,2025
+Dubai,Al Barsha,2BR,2,3,1189,Furnished,205675,17139,172.98,1,8,2024
+Dubai,Al Nahda,1BR,1,2,913,Furnished,66114,5509,72.41,2,7,2024
+Sharjah,Muwaileh,Studio,0,1,493,Furnished,26410,2200,53.57,1,8,2024
+Dubai,Jumeirah Lake Towers,1BR,1,1,766,Furnished,117334,9777,153.18,2,6,2024
+Dubai,Downtown Dubai,Studio,0,1,438,Furnished,45775,3814,104.51,4,7,2024
+Abu Dhabi,Corniche Area,2BR,2,2,1085,Furnished,163547,13628,150.73,1,7,2023
+Dubai,Deira,Villa,3,3,4979,Furnished,467483,38956,93.89,2,8,2024
+Dubai,Deira,2BR,2,3,1222,Furnished,209735,17477,171.63,2,3,2025
+Abu Dhabi,Khalifa City,2BR,2,2,1474,Unfurnished,124115,10342,84.2,4,3,2024
+Sharjah,Al Nahda,2BR,2,2,1042,Unfurnished,78304,6525,75.15,1,8,2024
+Dubai,Dubai Marina,2BR,2,3,1409,Furnished,206191,17182,146.34,1,5,2024
+Dubai,Al Nahda,2BR,2,2,1216,Furnished,98223,8185,80.78,2,4,2024
+Abu Dhabi,Corniche Area,2BR,2,3,1486,Furnished,106898,8908,71.94,2,6,2024
+Sharjah,Al Nahda,2BR,2,2,1216,Unfurnished,54397,4533,44.73,1,3,2025
+Ras Al Khaimah,Al Nakheel,3BR,3,4,2134,Semi-Furnished,87433,7286,40.97,1,7,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1038,Semi-Furnished,142344,11862,137.13,12,9,2024
+Dubai,Al Nahda,2BR,2,3,1075,Furnished,201169,16764,187.13,1,3,2025
+Dubai,Jumeirah Lake Towers,2BR,2,2,1121,Semi-Furnished,155248,12937,138.49,12,8,2024
+Dubai,JVC,1BR,1,2,866,Semi-Furnished,85318,7109,98.52,1,6,2024
+Sharjah,Muwaileh,2BR,2,2,1038,Semi-Furnished,68553,5712,66.04,2,4,2024
+Dubai,DIFC,Studio,0,1,554,Unfurnished,74918,6243,135.23,1,3,2024
+Abu Dhabi,Khalifa City,1BR,1,1,822,Semi-Furnished,90714,7559,110.36,12,8,2025
+Ajman,Ajman Downtown,1BR,1,1,696,Furnished,36619,3051,52.61,12,9,2025
+Abu Dhabi,Al Reem Island,1BR,1,2,873,Furnished,65681,5473,75.24,1,7,2023
+Dubai,Jumeirah Lake Towers,1BR,1,1,869,Unfurnished,95251,7937,109.61,4,5,2024
+Abu Dhabi,Al Muroor,1BR,1,1,695,Furnished,98379,8198,141.55,4,5,2025
+Abu Dhabi,Saadiyat Island,1BR,1,2,654,Unfurnished,73793,6149,112.83,2,3,2024
+Ras Al Khaimah,Al Hamra,1BR,1,1,932,Unfurnished,24158,2013,25.92,2,3,2023
+Dubai,Al Barsha,Studio,0,1,444,Semi-Furnished,47001,3916,105.86,4,9,2025
+Ajman,Al Nuaimia,3BR,3,4,2084,Furnished,90579,7548,43.46,4,3,2024
+Dubai,Jumeirah Village Triangle,1BR,1,1,767,Unfurnished,69489,5790,90.6,2,3,2024
+Abu Dhabi,Al Reem Island,3BR,3,3,1702,Furnished,228233,19019,134.1,4,8,2025
+Dubai,Bur Dubai,Studio,0,1,447,Furnished,82396,6866,184.33,12,5,2024
+Dubai,Palm Jumeirah,1BR,1,1,896,Unfurnished,97318,8109,108.61,1,7,2025
+Ajman,Al Jurf,1BR,1,1,702,Semi-Furnished,23272,1939,33.15,1,5,2024
+Dubai,Jumeirah Village Triangle,Studio,0,1,467,Furnished,54260,4521,116.19,4,5,2025
+Dubai,Business Bay,Studio,0,1,519,Furnished,61534,5127,118.56,2,3,2023
+Dubai,Dubai Marina,3BR,3,3,1472,Unfurnished,221865,18488,150.72,1,8,2024
+Sharjah,Al Qasimia,3BR,3,3,1656,Furnished,68346,5695,41.27,2,9,2023
+Ajman,Al Jurf,1BR,1,1,803,Unfurnished,26150,2179,32.57,4,9,2024
+Sharjah,Al Majaz,2BR,2,2,1014,Unfurnished,63333,5277,62.46,2,4,2024
+Sharjah,Al Majaz,Studio,0,1,561,Semi-Furnished,21663,1805,38.61,2,3,2024
+Dubai,Downtown Dubai,2BR,2,3,1368,Unfurnished,97910,8159,71.57,12,8,2024
+Abu Dhabi,Corniche Area,1BR,1,2,938,Furnished,77349,6445,82.46,1,8,2024
+Dubai,Palm Jumeirah,Studio,0,1,480,Semi-Furnished,62418,5201,130.04,12,6,2024
+Ajman,Ajman Downtown,2BR,2,3,1117,Furnished,60465,5038,54.13,4,5,2023
+Abu Dhabi,Khalifa City,2BR,2,3,1132,Semi-Furnished,127589,10632,112.71,1,5,2024
+Abu Dhabi,Al Reem Island,2BR,2,3,1138,Unfurnished,117533,9794,103.28,1,5,2024
+Dubai,Jumeirah Village Triangle,Studio,0,1,362,Semi-Furnished,43958,3663,121.43,1,7,2024
+Dubai,Al Barsha,1BR,1,1,744,Semi-Furnished,85694,7141,115.18,2,6,2025
+Ajman,Al Rashidiya,Villa,4,5,3819,Furnished,148002,12333,38.75,4,5,2025
+Dubai,Deira,Studio,0,1,472,Semi-Furnished,49900,4158,105.72,12,3,2025
+Dubai,Jumeirah Village Triangle,3BR,3,3,1821,Unfurnished,169711,14142,93.2,1,3,2024
+Ajman,Al Rashidiya,1BR,1,2,688,Furnished,24940,2078,36.25,4,9,2025
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,580,Unfurnished,33408,2784,57.6,1,3,2025
+Dubai,JVC,2BR,2,3,1004,Unfurnished,104029,8669,103.61,2,8,2024
+Dubai,JVC,1BR,1,1,785,Unfurnished,95631,7969,121.82,4,6,2024
+Dubai,JVC,2BR,2,3,1068,Furnished,211711,17642,198.23,1,8,2025
+Dubai,Al Nahda,1BR,1,2,753,Semi-Furnished,60315,5026,80.1,4,9,2024
+Abu Dhabi,Al Muroor,Studio,0,1,421,Semi-Furnished,62869,5239,149.33,2,9,2025
+Dubai,Palm Jumeirah,2BR,2,3,1406,Semi-Furnished,161599,13466,114.94,4,4,2024
+Dubai,Al Barsha,3BR,3,3,1830,Unfurnished,249719,20809,136.46,4,6,2024
+Abu Dhabi,Al Muroor,Studio,0,1,387,Semi-Furnished,47166,3930,121.88,12,4,2024
+Abu Dhabi,Corniche Area,Studio,0,1,374,Furnished,47713,3976,127.57,2,3,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1454,Unfurnished,91241,7603,62.75,2,6,2024
+Dubai,Dubai Marina,Villa,5,5,3489,Unfurnished,331878,27656,95.12,1,5,2024
+Dubai,Palm Jumeirah,2BR,2,2,1077,Furnished,200221,16685,185.91,2,8,2024
+Dubai,JVC,2BR,2,2,1054,Furnished,161193,13432,152.93,12,4,2024
+Abu Dhabi,Al Muroor,3BR,3,3,1748,Unfurnished,136399,11366,78.03,4,9,2024
+Dubai,Deira,Studio,0,1,441,Semi-Furnished,40658,3388,92.2,2,8,2023
+Sharjah,Al Majaz,Villa,4,4,3443,Furnished,191963,15996,55.75,1,3,2024
+Dubai,JVC,Studio,0,1,478,Unfurnished,63419,5284,132.68,4,4,2024
+Dubai,JVC,Studio,0,1,571,Furnished,53585,4465,93.84,12,5,2025
+Sharjah,Al Taawun,Studio,0,1,587,Unfurnished,31517,2626,53.69,1,4,2023
+Dubai,DIFC,2BR,2,3,1277,Furnished,167640,13970,131.28,12,4,2025
+Abu Dhabi,Saadiyat Island,2BR,2,3,1040,Semi-Furnished,143081,11923,137.58,2,3,2024
+Abu Dhabi,Saadiyat Island,Studio,0,1,380,Furnished,65122,5426,171.37,2,6,2024
+Dubai,Dubai Marina,2BR,2,3,1189,Unfurnished,120737,10061,101.54,12,6,2023
+Dubai,Business Bay,Studio,0,1,360,Furnished,51843,4320,144.01,1,5,2025
+Abu Dhabi,Saadiyat Island,1BR,1,2,938,Unfurnished,79077,6589,84.3,2,5,2024
+Dubai,Al Nahda,1BR,1,2,722,Unfurnished,55481,4623,76.84,4,3,2025
+Abu Dhabi,Corniche Area,1BR,1,2,757,Furnished,109463,9121,144.6,2,6,2023
+Dubai,Dubai Marina,3BR,3,4,1411,Unfurnished,166408,13867,117.94,4,9,2025
+Abu Dhabi,Saadiyat Island,2BR,2,2,1088,Furnished,167733,13977,154.17,4,7,2025
+Dubai,Dubai Marina,2BR,2,2,1085,Unfurnished,97182,8098,89.57,4,7,2023
+Dubai,Al Nahda,Studio,0,1,572,Semi-Furnished,64467,5372,112.7,2,4,2025
+Abu Dhabi,Corniche Area,2BR,2,2,1097,Furnished,127000,10583,115.77,4,4,2024
+Dubai,Dubai Marina,1BR,1,2,859,Semi-Furnished,104524,8710,121.68,1,6,2024
+Dubai,Al Nahda,3BR,3,3,1673,Furnished,183344,15278,109.59,1,6,2025
+Dubai,Bur Dubai,Studio,0,1,585,Unfurnished,44984,3748,76.9,1,3,2025
+Abu Dhabi,Al Reem Island,2BR,2,3,1375,Unfurnished,77050,6420,56.04,2,8,2024
+Dubai,DIFC,3BR,3,4,1743,Unfurnished,265566,22130,152.36,1,7,2025
+Dubai,Palm Jumeirah,3BR,3,4,2110,Semi-Furnished,172867,14405,81.93,1,9,2025
+Sharjah,Muwaileh,Studio,0,1,590,Furnished,38189,3182,64.73,1,7,2025
+Ras Al Khaimah,Mina Al Arab,3BR,3,4,1889,Unfurnished,66297,5524,35.1,1,3,2024
+Sharjah,Al Qasimia,1BR,1,1,717,Furnished,40505,3375,56.49,2,3,2023
+Dubai,Business Bay,1BR,1,1,819,Semi-Furnished,97423,8118,118.95,4,7,2025
+Dubai,Al Barsha,1BR,1,2,825,Unfurnished,69663,5805,84.44,1,6,2023
+Ajman,Al Rashidiya,Villa,5,6,4896,Unfurnished,64516,5376,13.18,2,4,2024
+Sharjah,Muwaileh,2BR,2,3,1058,Furnished,68566,5713,64.81,1,5,2025
+Ajman,Ajman Downtown,Studio,0,1,482,Furnished,16639,1386,34.52,12,5,2025
+Dubai,Deira,3BR,3,4,1755,Furnished,198414,16534,113.06,1,6,2025
+Dubai,Dubai Marina,2BR,2,2,1353,Furnished,137806,11483,101.85,4,5,2023
+Abu Dhabi,Al Muroor,Villa,3,4,4584,Furnished,436939,36411,95.32,1,6,2025
+Dubai,Al Barsha,2BR,2,3,1192,Unfurnished,148888,12407,124.91,12,4,2023
+Ras Al Khaimah,RAK City Centre,Villa,3,3,3530,Unfurnished,157266,13105,44.55,2,9,2025
+Sharjah,Al Taawun,2BR,2,2,1284,Furnished,59506,4958,46.34,2,9,2024
+Sharjah,Al Taawun,1BR,1,1,671,Unfurnished,38998,3249,58.12,1,8,2025
+Dubai,Deira,Villa,3,3,4476,Unfurnished,364403,30366,81.41,12,4,2024
+Dubai,Dubai Marina,Studio,0,1,367,Unfurnished,73752,6146,200.96,1,6,2024
+Sharjah,Muwaileh,2BR,2,3,1386,Unfurnished,60017,5001,43.3,12,6,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,877,Unfurnished,66536,5544,75.87,1,6,2024
+Abu Dhabi,Corniche Area,1BR,1,2,721,Unfurnished,79759,6646,110.62,2,4,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,751,Semi-Furnished,96272,8022,128.19,1,5,2025
+Dubai,Al Barsha,Villa,4,5,3213,Unfurnished,276347,23028,86.01,1,3,2023
+Dubai,JVC,Studio,0,1,523,Unfurnished,47525,3960,90.87,1,4,2025
+Dubai,Business Bay,2BR,2,2,1261,Furnished,155003,12916,122.92,4,3,2024
+Sharjah,Al Majaz,2BR,2,2,1382,Unfurnished,53629,4469,38.81,2,6,2025
+Sharjah,Al Nahda,1BR,1,2,661,Unfurnished,49251,4104,74.51,2,7,2023
+Dubai,Palm Jumeirah,1BR,1,2,832,Semi-Furnished,87549,7295,105.23,4,4,2024
+Dubai,Al Nahda,2BR,2,2,1034,Furnished,167112,13926,161.62,1,9,2024
+Dubai,Jumeirah Lake Towers,3BR,3,4,1915,Semi-Furnished,275129,22927,143.67,12,4,2024
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,715,Unfurnished,81585,6798,114.1,1,9,2025
+Abu Dhabi,Al Muroor,3BR,3,3,1420,Unfurnished,158364,13197,111.52,12,6,2023
+Dubai,Downtown Dubai,1BR,1,2,690,Unfurnished,88142,7345,127.74,2,9,2025
+Abu Dhabi,Saadiyat Island,2BR,2,2,1065,Semi-Furnished,143085,11923,134.35,4,3,2023
+Dubai,Al Nahda,Villa,4,4,2769,Furnished,417800,34816,150.88,1,8,2024
+Dubai,Bur Dubai,2BR,2,2,1373,Furnished,199612,16634,145.38,2,7,2025
+Sharjah,Al Majaz,2BR,2,2,1107,Semi-Furnished,60662,5055,54.8,1,8,2023
+Abu Dhabi,Mohammed Bin Zayed City,Villa,3,3,2697,Furnished,416263,34688,154.34,2,3,2023
+Dubai,Deira,Studio,0,1,392,Semi-Furnished,70409,5867,179.61,12,7,2024
+Dubai,Downtown Dubai,1BR,1,1,800,Unfurnished,64110,5342,80.14,1,4,2023
+Abu Dhabi,Al Reem Island,Villa,3,3,3881,Unfurnished,388582,32381,100.12,4,4,2023
+Ras Al Khaimah,Al Hamra,1BR,1,2,675,Furnished,49037,4086,72.65,12,5,2025
+Abu Dhabi,Corniche Area,2BR,2,2,1303,Semi-Furnished,128157,10679,98.36,1,6,2023
+Abu Dhabi,Al Reem Island,1BR,1,1,918,Semi-Furnished,60740,5061,66.17,1,3,2024
+Abu Dhabi,Al Muroor,2BR,2,2,1081,Semi-Furnished,83069,6922,76.84,4,7,2024
+Dubai,DIFC,2BR,2,2,1075,Furnished,157462,13121,146.48,2,5,2024
+Dubai,Dubai Marina,1BR,1,2,916,Furnished,98911,8242,107.98,4,4,2025
+Dubai,Palm Jumeirah,2BR,2,2,1411,Semi-Furnished,126662,10555,89.77,1,6,2024
+Abu Dhabi,Al Muroor,1BR,1,1,670,Unfurnished,93790,7815,139.99,1,9,2023
+Ras Al Khaimah,Mina Al Arab,2BR,2,3,1274,Unfurnished,45076,3756,35.38,1,7,2024
+Dubai,Business Bay,3BR,3,4,2069,Furnished,289798,24149,140.07,4,6,2024
+Abu Dhabi,Al Muroor,Studio,0,1,508,Semi-Furnished,46142,3845,90.83,1,4,2023
+Ajman,Al Rashidiya,1BR,1,2,821,Semi-Furnished,20787,1732,25.32,2,7,2023
+Sharjah,Al Nahda,3BR,3,3,1409,Furnished,123336,10278,87.53,1,3,2025
+Sharjah,Muwaileh,1BR,1,2,851,Unfurnished,28683,2390,33.71,2,4,2025
+Abu Dhabi,Corniche Area,Studio,0,1,468,Semi-Furnished,49941,4161,106.71,2,7,2023
+Abu Dhabi,Khalifa City,2BR,2,2,1440,Unfurnished,149696,12474,103.96,2,5,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,929,Unfurnished,81910,6825,88.17,2,8,2024
+Dubai,Palm Jumeirah,Studio,0,1,485,Furnished,45819,3818,94.47,1,9,2024
+Dubai,Deira,Studio,0,1,498,Furnished,39646,3303,79.61,1,8,2025
+Dubai,Downtown Dubai,Studio,0,1,384,Furnished,58881,4906,153.34,2,8,2024
+Ras Al Khaimah,Mina Al Arab,Studio,0,1,557,Furnished,19980,1665,35.87,4,9,2024
+Dubai,JVC,2BR,2,3,1236,Semi-Furnished,100541,8378,81.34,12,8,2025
+Ajman,Al Nuaimia,2BR,2,3,1453,Unfurnished,44669,3722,30.74,2,3,2025
+Dubai,JVC,Studio,0,1,415,Furnished,43449,3620,104.7,2,3,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,911,Unfurnished,73073,6089,80.21,2,8,2024
+Dubai,Dubai Marina,1BR,1,2,940,Unfurnished,67329,5610,71.63,4,8,2024
+Sharjah,Al Nahda,1BR,1,2,715,Unfurnished,37686,3140,52.71,12,8,2024
+Abu Dhabi,Al Reem Island,3BR,3,4,1563,Semi-Furnished,182427,15202,116.72,4,8,2023
+Dubai,Al Barsha,Villa,3,3,3463,Unfurnished,230200,19183,66.47,4,6,2025
+Dubai,JVC,2BR,2,2,1389,Furnished,157766,13147,113.58,2,6,2024
+Dubai,Downtown Dubai,2BR,2,3,1381,Furnished,209337,17444,151.58,12,9,2023
+Dubai,DIFC,Studio,0,1,356,Furnished,69990,5832,196.6,1,3,2024
+Dubai,JVC,Studio,0,1,527,Semi-Furnished,46631,3885,88.48,4,8,2025
+Dubai,Al Barsha,2BR,2,3,1085,Furnished,212580,17715,195.93,2,8,2024
+Dubai,Jumeirah Lake Towers,1BR,1,1,714,Furnished,90875,7572,127.28,12,7,2025
+Sharjah,Al Majaz,Villa,5,5,3199,Furnished,139637,11636,43.65,1,9,2024
+Dubai,Bur Dubai,3BR,3,4,2132,Semi-Furnished,158784,13232,74.48,12,4,2024
+Ras Al Khaimah,Al Nakheel,2BR,2,2,1059,Unfurnished,57000,4750,53.82,1,4,2025
+Sharjah,Al Taawun,3BR,3,3,1599,Semi-Furnished,110173,9181,68.9,2,9,2025
+Dubai,Dubai Marina,2BR,2,2,1332,Unfurnished,107614,8967,80.79,4,7,2025
+Dubai,JVC,Studio,0,1,508,Unfurnished,54804,4567,107.88,12,9,2024
+Sharjah,Al Taawun,1BR,1,2,657,Unfurnished,54956,4579,83.65,12,6,2023
+Sharjah,Al Nahda,1BR,1,2,698,Unfurnished,44393,3699,63.6,12,3,2025
+Dubai,Jumeirah Lake Towers,3BR,3,4,1887,Furnished,189708,15809,100.53,2,9,2024
+Abu Dhabi,Khalifa City,Studio,0,1,495,Furnished,47230,3935,95.41,2,5,2024
+Dubai,JVC,Studio,0,1,521,Semi-Furnished,36184,3015,69.45,1,7,2023
+Sharjah,Al Nahda,3BR,3,3,1929,Semi-Furnished,97275,8106,50.43,4,8,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1344,Unfurnished,132941,11078,98.91,1,4,2023
+Abu Dhabi,Khalifa City,Studio,0,1,500,Unfurnished,39870,3322,79.74,4,7,2024
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,460,Semi-Furnished,60611,5050,131.76,2,4,2024
+Sharjah,Muwaileh,2BR,2,3,1482,Furnished,65356,5446,44.1,4,4,2024
+Sharjah,Al Taawun,2BR,2,3,1392,Furnished,82404,6867,59.2,4,8,2025
+Dubai,Deira,2BR,2,2,1399,Unfurnished,174464,14538,124.71,12,5,2024
+Dubai,JVC,1BR,1,1,876,Semi-Furnished,76978,6414,87.87,4,8,2025
+Dubai,JVC,2BR,2,2,1019,Semi-Furnished,153958,12829,151.09,2,7,2025
+Dubai,Jumeirah Village Triangle,2BR,2,3,1253,Unfurnished,91643,7636,73.14,1,9,2025
+Dubai,Business Bay,2BR,2,3,1075,Unfurnished,163229,13602,151.84,4,9,2025
+Abu Dhabi,Saadiyat Island,1BR,1,2,795,Unfurnished,78854,6571,99.19,4,6,2023
+Ras Al Khaimah,Al Nakheel,Villa,5,5,3783,Unfurnished,147984,12332,39.12,4,9,2025
+Dubai,Deira,2BR,2,2,1258,Semi-Furnished,189844,15820,150.91,2,8,2023
+Abu Dhabi,Corniche Area,3BR,3,4,1946,Furnished,153276,12773,78.76,2,7,2025
+Dubai,Deira,1BR,1,1,909,Furnished,113117,9426,124.44,2,5,2025
+Abu Dhabi,Saadiyat Island,2BR,2,2,1187,Unfurnished,92069,7672,77.56,12,3,2025
+Dubai,Al Barsha,Studio,0,1,532,Furnished,47650,3970,89.57,2,8,2025
+Sharjah,Al Nahda,1BR,1,2,733,Furnished,34899,2908,47.61,2,7,2024
+Dubai,Downtown Dubai,1BR,1,2,797,Unfurnished,104823,8735,131.52,4,4,2025
+Sharjah,Al Qasimia,2BR,2,2,1068,Semi-Furnished,61682,5140,57.75,2,3,2023
+Ras Al Khaimah,Al Nakheel,2BR,2,3,1177,Furnished,44376,3698,37.7,12,3,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1042,Unfurnished,82521,6876,79.19,2,3,2025
+Dubai,Jumeirah Lake Towers,3BR,3,4,1421,Furnished,164611,13717,115.84,4,5,2023
+Abu Dhabi,Saadiyat Island,Studio,0,1,448,Furnished,67448,5620,150.55,12,9,2024
+Abu Dhabi,Al Muroor,2BR,2,2,1231,Furnished,121822,10151,98.96,1,6,2025
+Ajman,Al Jurf,2BR,2,3,1065,Unfurnished,35193,2932,33.05,2,6,2024
+Dubai,JVC,Studio,0,1,527,Semi-Furnished,61309,5109,116.34,1,5,2024
+Abu Dhabi,Al Muroor,1BR,1,1,734,Unfurnished,71800,5983,97.82,2,8,2024
+Dubai,Bur Dubai,2BR,2,2,1386,Furnished,190045,15837,137.12,12,5,2025
+Dubai,Palm Jumeirah,Studio,0,1,525,Unfurnished,65380,5448,124.53,12,8,2024
+Sharjah,Muwaileh,Studio,0,1,478,Furnished,35821,2985,74.94,4,7,2025
+Dubai,Jumeirah Lake Towers,Villa,5,5,4060,Furnished,237095,19757,58.4,12,6,2023
+Dubai,Bur Dubai,2BR,2,3,1485,Furnished,210169,17514,141.53,12,6,2025
+Ajman,Al Nuaimia,2BR,2,3,1469,Furnished,44808,3734,30.5,1,4,2024
+Dubai,Dubai Marina,Studio,0,1,383,Unfurnished,57556,4796,150.28,2,4,2024
+Dubai,Dubai Marina,2BR,2,2,1349,Semi-Furnished,165391,13782,122.6,4,6,2024
+Dubai,Palm Jumeirah,1BR,1,2,850,Unfurnished,55155,4596,64.89,1,9,2023
+Sharjah,Al Qasimia,Studio,0,1,530,Unfurnished,22370,1864,42.21,1,6,2025
+Sharjah,Al Taawun,Studio,0,1,568,Semi-Furnished,35198,2933,61.97,2,8,2023
+Sharjah,Muwaileh,2BR,2,2,1083,Semi-Furnished,82350,6862,76.04,12,8,2024
+Dubai,Business Bay,3BR,3,4,1674,Semi-Furnished,152546,12712,91.13,2,9,2023
+Abu Dhabi,Al Reem Island,2BR,2,2,1119,Unfurnished,127142,10595,113.62,1,3,2024
+Dubai,DIFC,1BR,1,1,876,Unfurnished,101733,8477,116.13,1,3,2025
+Ajman,Al Nuaimia,3BR,3,3,2031,Furnished,73798,6149,36.34,4,7,2023
+Dubai,Al Nahda,1BR,1,1,904,Semi-Furnished,88373,7364,97.76,2,7,2024
+Dubai,DIFC,Studio,0,1,565,Semi-Furnished,60515,5042,107.11,1,9,2024
+Ajman,Ajman Downtown,1BR,1,2,742,Furnished,32301,2691,43.53,2,8,2025
+Abu Dhabi,Al Muroor,1BR,1,1,725,Furnished,93447,7787,128.89,1,4,2025
+Dubai,Palm Jumeirah,Villa,3,4,4761,Unfurnished,484214,40351,101.7,2,6,2024
+Ajman,Al Rashidiya,1BR,1,2,890,Furnished,35337,2944,39.7,2,7,2024
+Abu Dhabi,Al Reem Island,2BR,2,3,1135,Furnished,106615,8884,93.93,2,4,2023
+Dubai,Jumeirah Lake Towers,Studio,0,1,582,Furnished,43104,3592,74.06,4,3,2023
+Abu Dhabi,Al Reem Island,3BR,3,3,2178,Unfurnished,132054,11004,60.63,1,9,2024
+Dubai,Bur Dubai,1BR,1,2,758,Semi-Furnished,105670,8805,139.41,12,4,2024
+Sharjah,Muwaileh,Studio,0,1,524,Unfurnished,29654,2471,56.59,1,4,2024
+Abu Dhabi,Al Muroor,3BR,3,3,2150,Furnished,146023,12168,67.92,2,5,2024
+Ajman,Al Nuaimia,2BR,2,3,1330,Furnished,51272,4272,38.55,12,5,2024
+Abu Dhabi,Al Muroor,3BR,3,3,2004,Unfurnished,170058,14171,84.86,1,4,2024
+Dubai,Dubai Marina,1BR,1,1,862,Unfurnished,103438,8619,120.0,4,3,2024
+Abu Dhabi,Saadiyat Island,3BR,3,3,2010,Unfurnished,127514,10626,63.44,4,8,2024
+Dubai,Business Bay,2BR,2,2,1334,Semi-Furnished,177620,14801,133.15,2,5,2023
+Dubai,JVC,2BR,2,2,1289,Unfurnished,170920,14243,132.6,1,3,2023
+Dubai,Bur Dubai,Studio,0,1,520,Unfurnished,49297,4108,94.8,1,5,2025
+Abu Dhabi,Khalifa City,2BR,2,2,1364,Unfurnished,92438,7703,67.77,2,5,2024
+Dubai,Al Barsha,Studio,0,1,583,Unfurnished,69226,5768,118.74,2,7,2024
+Dubai,Deira,3BR,3,4,2045,Unfurnished,138036,11503,67.5,1,7,2024
+Ras Al Khaimah,Al Nakheel,1BR,1,1,717,Furnished,27378,2281,38.18,2,7,2024
+Sharjah,Muwaileh,3BR,3,4,1508,Semi-Furnished,106714,8892,70.77,4,8,2023
+Dubai,JVC,3BR,3,3,1679,Unfurnished,215376,17948,128.28,2,4,2023
+Dubai,Bur Dubai,Villa,4,4,4284,Unfurnished,499313,41609,116.55,1,7,2024
+Sharjah,Muwaileh,2BR,2,2,1116,Semi-Furnished,52749,4395,47.27,12,9,2024
+Dubai,Bur Dubai,2BR,2,3,1019,Semi-Furnished,97318,8109,95.5,1,8,2023
+Dubai,Bur Dubai,Villa,4,5,3194,Unfurnished,275071,22922,86.12,2,3,2024
+Dubai,DIFC,2BR,2,3,1178,Unfurnished,189946,15828,161.24,4,6,2024
+Sharjah,Al Qasimia,2BR,2,2,1327,Semi-Furnished,62478,5206,47.08,12,3,2024
+Dubai,Al Nahda,3BR,3,3,1893,Unfurnished,251668,20972,132.95,2,4,2025
+Abu Dhabi,Saadiyat Island,2BR,2,3,1125,Furnished,108487,9040,96.43,1,3,2025
+Dubai,Business Bay,Villa,5,6,2612,Furnished,296518,24709,113.52,1,3,2023
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,537,Semi-Furnished,39856,3321,74.22,2,5,2025
+Dubai,JVC,1BR,1,2,724,Furnished,73145,6095,101.03,2,6,2023
+Abu Dhabi,Corniche Area,Studio,0,1,415,Semi-Furnished,34904,2908,84.11,4,6,2025
+Dubai,Palm Jumeirah,Studio,0,1,383,Furnished,48702,4058,127.16,1,8,2025
+Dubai,Jumeirah Village Triangle,Studio,0,1,582,Furnished,69522,5793,119.45,2,5,2023
+Abu Dhabi,Al Reem Island,Studio,0,1,539,Unfurnished,44566,3713,82.68,1,8,2025
+Abu Dhabi,Al Muroor,1BR,1,1,671,Semi-Furnished,69548,5795,103.65,4,5,2023
+Dubai,Downtown Dubai,1BR,1,1,776,Semi-Furnished,97348,8112,125.45,1,9,2025
+Dubai,Downtown Dubai,2BR,2,3,1208,Unfurnished,153703,12808,127.24,1,3,2025
+Ajman,Al Jurf,Studio,0,1,456,Semi-Furnished,20808,1734,45.63,2,6,2025
+Ajman,Ajman Downtown,Villa,5,5,4495,Furnished,65807,5483,14.64,2,9,2023
+Dubai,Palm Jumeirah,2BR,2,2,1022,Furnished,124749,10395,122.06,12,7,2025
+Sharjah,Al Nahda,Villa,3,4,4246,Furnished,178660,14888,42.08,12,8,2023
+Dubai,Downtown Dubai,1BR,1,2,885,Furnished,110058,9171,124.36,2,7,2025
+Sharjah,Al Nahda,3BR,3,3,1499,Semi-Furnished,79598,6633,53.1,2,4,2024
+Ajman,Ajman Downtown,Studio,0,1,521,Semi-Furnished,26605,2217,51.07,2,8,2025
+Dubai,DIFC,Studio,0,1,487,Furnished,67472,5622,138.55,1,4,2023
+Dubai,Al Barsha,1BR,1,1,787,Furnished,72468,6039,92.08,2,8,2025
+Abu Dhabi,Corniche Area,Studio,0,1,537,Semi-Furnished,62084,5173,115.61,4,9,2025
+Sharjah,Al Taawun,2BR,2,2,1169,Unfurnished,43866,3655,37.52,1,4,2025
+Dubai,DIFC,1BR,1,2,656,Unfurnished,95992,7999,146.33,4,5,2024
+Abu Dhabi,Corniche Area,3BR,3,3,2175,Unfurnished,130936,10911,60.2,2,7,2025
+Dubai,DIFC,Studio,0,1,505,Furnished,39334,3277,77.89,1,6,2023
+Ras Al Khaimah,Al Nakheel,Villa,5,5,2933,Semi-Furnished,101244,8437,34.52,2,8,2024
+Dubai,Jumeirah Lake Towers,Studio,0,1,487,Unfurnished,43704,3642,89.74,4,7,2024
+Abu Dhabi,Al Muroor,1BR,1,2,824,Semi-Furnished,61616,5134,74.78,12,3,2025
+Abu Dhabi,Al Reem Island,Studio,0,1,401,Furnished,50877,4239,126.88,12,3,2023
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,943,Unfurnished,71625,5968,75.95,2,8,2025
+Dubai,Al Barsha,Studio,0,1,586,Unfurnished,33116,2759,56.51,4,5,2025
+Sharjah,Al Nahda,1BR,1,2,901,Unfurnished,39607,3300,43.96,1,6,2024
+Dubai,Jumeirah Village Triangle,2BR,2,2,1107,Furnished,133253,11104,120.37,4,4,2025
+Dubai,Downtown Dubai,Villa,5,6,4519,Semi-Furnished,416014,34667,92.06,4,9,2024
+Ras Al Khaimah,Al Nakheel,2BR,2,3,1073,Furnished,68644,5720,63.97,4,4,2025
+Dubai,Palm Jumeirah,3BR,3,3,2002,Unfurnished,214289,17857,107.04,2,7,2024
+Abu Dhabi,Al Reem Island,Studio,0,1,504,Unfurnished,54037,4503,107.22,4,3,2024
+Dubai,Deira,1BR,1,1,762,Semi-Furnished,102468,8539,134.47,4,3,2024
+Dubai,Al Nahda,2BR,2,3,1113,Unfurnished,151641,12636,136.25,1,6,2025
+Dubai,DIFC,1BR,1,2,927,Furnished,117276,9773,126.51,2,7,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1370,Furnished,112269,9355,81.95,12,9,2024
+Sharjah,Al Majaz,1BR,1,1,891,Unfurnished,36030,3002,40.44,2,5,2024
+Dubai,Al Nahda,2BR,2,2,1482,Furnished,134038,11169,90.44,4,5,2024
+Dubai,Palm Jumeirah,2BR,2,2,1322,Unfurnished,95775,7981,72.45,1,7,2024
+Dubai,Deira,Studio,0,1,598,Furnished,79975,6664,133.74,1,4,2023
+Dubai,JVC,Studio,0,1,435,Semi-Furnished,73922,6160,169.94,4,8,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,679,Unfurnished,77990,6499,114.86,1,5,2025
+Dubai,Al Barsha,1BR,1,2,671,Semi-Furnished,78954,6579,117.67,2,3,2024
+Dubai,Al Nahda,2BR,2,2,1008,Semi-Furnished,121675,10139,120.71,1,8,2024
+Abu Dhabi,Al Reem Island,1BR,1,1,890,Unfurnished,61156,5096,68.71,12,6,2024
+Dubai,Jumeirah Village Triangle,Studio,0,1,588,Semi-Furnished,35609,2967,60.56,1,8,2025
+Dubai,DIFC,Studio,0,1,433,Furnished,61690,5140,142.47,4,3,2023
+Abu Dhabi,Al Reem Island,Villa,4,4,4067,Unfurnished,293184,24432,72.09,1,6,2023
+Sharjah,Al Taawun,2BR,2,2,1215,Furnished,89198,7433,73.41,2,3,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,662,Unfurnished,89194,7432,134.73,12,5,2025
+Sharjah,Al Majaz,2BR,2,2,1021,Furnished,77967,6497,76.36,1,9,2025
+Ajman,Ajman Downtown,3BR,3,3,1899,Unfurnished,61074,5089,32.16,1,7,2023
+Dubai,Dubai Marina,2BR,2,3,1068,Semi-Furnished,100598,8383,94.19,1,8,2025
+Dubai,Al Nahda,2BR,2,2,1166,Furnished,127706,10642,109.52,2,9,2025
+Dubai,Al Barsha,1BR,1,1,678,Furnished,128565,10713,189.62,1,3,2024
+Dubai,Downtown Dubai,Villa,3,3,3841,Furnished,479679,39973,124.88,2,6,2023
+Dubai,Al Nahda,1BR,1,2,940,Furnished,131994,10999,140.42,12,8,2024
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,568,Semi-Furnished,30993,2582,54.57,2,5,2025
+Abu Dhabi,Khalifa City,1BR,1,2,856,Semi-Furnished,102922,8576,120.24,1,8,2024
+Dubai,JVC,2BR,2,2,1472,Furnished,183788,15315,124.86,12,8,2025
+Dubai,JVC,2BR,2,2,1283,Unfurnished,169381,14115,132.02,1,9,2024
+Dubai,JVC,Villa,4,5,3117,Semi-Furnished,269715,22476,86.53,1,4,2025
+Dubai,Al Nahda,Studio,0,1,442,Furnished,70193,5849,158.81,2,5,2024
+Abu Dhabi,Khalifa City,2BR,2,2,1167,Unfurnished,79017,6584,67.71,4,9,2025
+Dubai,DIFC,1BR,1,1,939,Furnished,88399,7366,94.14,2,8,2024
+Abu Dhabi,Khalifa City,Studio,0,1,368,Semi-Furnished,30829,2569,83.77,2,8,2024
+Dubai,Al Nahda,1BR,1,1,858,Furnished,114748,9562,133.74,1,3,2024
+Sharjah,Al Qasimia,3BR,3,4,1586,Furnished,87547,7295,55.2,2,5,2024
+Sharjah,Al Taawun,1BR,1,2,741,Semi-Furnished,32274,2689,43.55,2,5,2024
+Dubai,Jumeirah Village Triangle,2BR,2,2,1087,Unfurnished,186948,15579,171.99,1,8,2025
+Dubai,Deira,3BR,3,4,2113,Unfurnished,135103,11258,63.94,4,7,2025
+Dubai,Dubai Marina,3BR,3,3,1711,Furnished,152015,12667,88.85,2,7,2024
+Sharjah,Al Qasimia,2BR,2,3,1176,Unfurnished,66147,5512,56.25,1,3,2025
+Ajman,Al Nuaimia,Studio,0,1,518,Furnished,16783,1398,32.4,1,3,2025
+Dubai,Al Barsha,1BR,1,1,814,Furnished,132075,11006,162.25,1,6,2025
+Dubai,Palm Jumeirah,Studio,0,1,457,Unfurnished,52929,4410,115.82,1,3,2023
+Dubai,Business Bay,2BR,2,3,1494,Furnished,200142,16678,133.96,2,4,2023
+Dubai,Al Barsha,Studio,0,1,492,Furnished,73450,6120,149.29,2,5,2024
+Dubai,Business Bay,1BR,1,1,824,Unfurnished,90010,7500,109.24,2,4,2024
+Sharjah,Al Qasimia,2BR,2,2,1319,Unfurnished,50799,4233,38.51,2,4,2024
+Dubai,Business Bay,2BR,2,2,1102,Unfurnished,90126,7510,81.78,12,3,2023
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,931,Furnished,99438,8286,106.81,2,3,2025
+Sharjah,Al Majaz,Studio,0,1,548,Furnished,31263,2605,57.05,2,4,2023
+Dubai,DIFC,Studio,0,1,477,Furnished,85347,7112,178.92,2,8,2023
+Abu Dhabi,Al Muroor,Villa,4,5,3184,Unfurnished,377443,31453,118.54,2,8,2024
+Ras Al Khaimah,Al Nakheel,2BR,2,3,1181,Furnished,67787,5648,57.4,2,9,2024
+Dubai,Jumeirah Lake Towers,2BR,2,3,1385,Furnished,106979,8914,77.24,2,6,2024
+Dubai,DIFC,Studio,0,1,599,Unfurnished,58531,4877,97.71,4,8,2024
+Dubai,Deira,Studio,0,1,408,Unfurnished,56255,4687,137.88,2,6,2023
+Dubai,Business Bay,1BR,1,1,941,Unfurnished,105964,8830,112.61,1,8,2024
+Dubai,Al Barsha,2BR,2,3,1058,Furnished,157236,13103,148.62,2,4,2024
+Ajman,Ajman Downtown,1BR,1,2,651,Furnished,45814,3817,70.37,4,9,2024
+Sharjah,Al Nahda,1BR,1,1,871,Unfurnished,29334,2444,33.68,2,6,2024
+Dubai,Jumeirah Village Triangle,2BR,2,2,1436,Furnished,182266,15188,126.93,12,9,2025
+Sharjah,Al Majaz,2BR,2,2,1391,Furnished,46233,3852,33.24,2,8,2024
+Ajman,Al Jurf,3BR,3,3,2087,Semi-Furnished,79756,6646,38.22,2,5,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,913,Furnished,90736,7561,99.38,1,8,2024
+Ras Al Khaimah,Mina Al Arab,1BR,1,1,812,Semi-Furnished,30771,2564,37.9,1,7,2024
+Dubai,Business Bay,1BR,1,2,940,Unfurnished,80525,6710,85.66,4,4,2023
+Dubai,Al Nahda,Studio,0,1,557,Unfurnished,55993,4666,100.53,2,5,2024
+Ras Al Khaimah,Mina Al Arab,2BR,2,3,1138,Semi-Furnished,53174,4431,46.73,2,7,2024
+Dubai,Downtown Dubai,1BR,1,1,819,Semi-Furnished,72671,6055,88.73,4,5,2024
+Dubai,Palm Jumeirah,3BR,3,3,1910,Unfurnished,166182,13848,87.01,1,8,2023
+Abu Dhabi,Al Muroor,2BR,2,2,1430,Unfurnished,136845,11403,95.7,1,4,2025
+Sharjah,Muwaileh,2BR,2,3,1019,Unfurnished,61259,5104,60.12,2,4,2024
+Dubai,Al Barsha,2BR,2,3,1074,Furnished,158731,13227,147.79,2,7,2025
+Dubai,JVC,2BR,2,2,1317,Semi-Furnished,130567,10880,99.14,12,5,2024
+Dubai,Palm Jumeirah,2BR,2,3,1418,Semi-Furnished,92743,7728,65.4,2,3,2024
+Ras Al Khaimah,Mina Al Arab,1BR,1,1,925,Furnished,33437,2786,36.15,4,3,2025
+Ajman,Al Rashidiya,1BR,1,2,720,Semi-Furnished,20523,1710,28.5,1,4,2024
+Dubai,Deira,Studio,0,1,475,Semi-Furnished,54115,4509,113.93,1,6,2023
+Sharjah,Al Qasimia,1BR,1,2,787,Furnished,29740,2478,37.79,1,7,2024
+Ras Al Khaimah,RAK City Centre,Studio,0,1,515,Unfurnished,25486,2123,49.49,1,9,2023
+Sharjah,Al Qasimia,2BR,2,3,1237,Unfurnished,74057,6171,59.87,12,8,2024
+Dubai,Jumeirah Lake Towers,Villa,4,4,3276,Unfurnished,432084,36007,131.89,4,4,2024
+Sharjah,Al Qasimia,3BR,3,3,1439,Unfurnished,98856,8238,68.7,4,7,2024
+Dubai,Business Bay,1BR,1,2,876,Furnished,70825,5902,80.85,2,6,2024
+Dubai,Dubai Marina,3BR,3,4,1988,Unfurnished,196788,16399,98.99,2,9,2024
+Ras Al Khaimah,Al Nakheel,Villa,3,4,3945,Furnished,157815,13151,40.0,1,5,2025
+Sharjah,Al Qasimia,1BR,1,2,834,Unfurnished,31855,2654,38.2,2,4,2024
+Dubai,Deira,2BR,2,2,1126,Semi-Furnished,149122,12426,132.44,2,4,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1432,Unfurnished,85878,7156,59.97,2,3,2023
+Dubai,Palm Jumeirah,1BR,1,2,928,Semi-Furnished,98591,8215,106.24,4,4,2024
+Abu Dhabi,Al Muroor,Studio,0,1,468,Unfurnished,33592,2799,71.78,4,3,2024
+Ajman,Al Rashidiya,1BR,1,2,820,Unfurnished,19117,1593,23.31,2,9,2024
+Dubai,JVC,2BR,2,2,1470,Unfurnished,186739,15561,127.03,4,3,2025
+Dubai,Downtown Dubai,Studio,0,1,364,Furnished,41159,3429,113.07,1,3,2023
+Ajman,Ajman Downtown,2BR,2,2,1370,Furnished,35998,2999,26.28,1,3,2023
+Abu Dhabi,Saadiyat Island,3BR,3,4,1892,Furnished,178706,14892,94.45,1,3,2023
+Dubai,Business Bay,Studio,0,1,452,Furnished,66311,5525,146.71,1,8,2025
+Abu Dhabi,Al Muroor,2BR,2,2,1298,Furnished,137720,11476,106.1,4,3,2023
+Abu Dhabi,Khalifa City,Villa,5,6,4219,Furnished,434215,36184,102.92,12,4,2024
+Abu Dhabi,Khalifa City,Villa,3,3,3422,Furnished,378436,31536,110.59,1,6,2023
+Dubai,Downtown Dubai,1BR,1,1,767,Furnished,69802,5816,91.01,1,4,2025
+Dubai,Al Nahda,Studio,0,1,512,Semi-Furnished,44838,3736,87.57,2,9,2024
+Ajman,Ajman Downtown,3BR,3,4,1767,Furnished,69650,5804,39.42,12,8,2023
+Abu Dhabi,Al Muroor,3BR,3,3,1880,Furnished,215653,17971,114.71,1,4,2024
+Abu Dhabi,Al Reem Island,2BR,2,3,1112,Unfurnished,135281,11273,121.66,4,9,2024
+Ajman,Al Rashidiya,3BR,3,4,1951,Unfurnished,49878,4156,25.57,1,3,2024
+Dubai,Jumeirah Lake Towers,2BR,2,2,1036,Furnished,167499,13958,161.68,1,7,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1475,Unfurnished,77866,6488,52.79,2,9,2025
+Dubai,DIFC,1BR,1,2,833,Semi-Furnished,101402,8450,121.73,1,6,2023
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,598,Unfurnished,38350,3195,64.13,4,7,2024
+Dubai,Palm Jumeirah,3BR,3,3,2001,Furnished,288180,24015,144.02,12,8,2025
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,376,Semi-Furnished,42989,3582,114.33,1,5,2024
+Abu Dhabi,Al Reem Island,Studio,0,1,354,Furnished,57997,4833,163.83,4,5,2024
+Ras Al Khaimah,Al Hamra,2BR,2,2,1398,Furnished,53726,4477,38.43,4,6,2025
+Abu Dhabi,Corniche Area,1BR,1,1,693,Semi-Furnished,95406,7950,137.67,12,5,2024
+Dubai,Al Barsha,2BR,2,2,1420,Unfurnished,132929,11077,93.61,1,5,2024
+Ajman,Al Rashidiya,Studio,0,1,543,Unfurnished,21499,1791,39.59,4,9,2024
+Ras Al Khaimah,RAK City Centre,1BR,1,1,752,Semi-Furnished,45265,3772,60.19,1,5,2024
+Dubai,Deira,Studio,0,1,447,Unfurnished,59356,4946,132.79,1,7,2023
+Ajman,Al Jurf,1BR,1,2,655,Unfurnished,37459,3121,57.19,2,4,2024
+Dubai,Palm Jumeirah,2BR,2,2,1105,Unfurnished,187266,15605,169.47,1,6,2025
+Dubai,Al Barsha,Studio,0,1,371,Semi-Furnished,67459,5621,181.83,1,9,2024
+Ras Al Khaimah,RAK City Centre,Studio,0,1,574,Unfurnished,16123,1343,28.09,1,3,2024
+Abu Dhabi,Al Muroor,1BR,1,1,930,Semi-Furnished,101151,8429,108.76,4,9,2024
+Ajman,Al Rashidiya,Studio,0,1,518,Furnished,28626,2385,55.26,1,4,2023
+Dubai,Al Barsha,3BR,3,4,2120,Furnished,249204,20767,117.55,2,3,2024
+Dubai,Dubai Marina,Studio,0,1,355,Unfurnished,40378,3364,113.74,1,9,2024
+Abu Dhabi,Saadiyat Island,1BR,1,1,932,Furnished,102985,8582,110.5,2,9,2025
+Abu Dhabi,Al Muroor,Studio,0,1,366,Semi-Furnished,46750,3895,127.73,4,6,2024
+Ajman,Al Jurf,Studio,0,1,425,Furnished,28654,2387,67.42,4,8,2024
+Dubai,Deira,1BR,1,2,877,Furnished,90072,7506,102.7,2,7,2024
+Sharjah,Al Majaz,2BR,2,3,1325,Furnished,74589,6215,56.29,1,4,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,870,Furnished,112747,9395,129.59,1,6,2025
+Dubai,JVC,2BR,2,3,1147,Semi-Furnished,181967,15163,158.65,1,4,2025
+Abu Dhabi,Saadiyat Island,2BR,2,2,1299,Furnished,116785,9732,89.9,2,4,2025
+Dubai,Business Bay,Studio,0,1,508,Unfurnished,42680,3556,84.02,2,4,2024
+Dubai,Palm Jumeirah,2BR,2,2,1015,Unfurnished,183064,15255,180.36,1,5,2025
+Dubai,Jumeirah Village Triangle,Studio,0,1,558,Furnished,65413,5451,117.23,4,3,2025
+Sharjah,Al Taawun,2BR,2,2,1018,Unfurnished,72535,6044,71.25,12,5,2025
+Dubai,Al Nahda,Studio,0,1,398,Semi-Furnished,49576,4131,124.56,1,6,2023
+Sharjah,Al Majaz,1BR,1,1,691,Furnished,29091,2424,42.1,2,7,2025
+Sharjah,Al Nahda,Studio,0,1,438,Furnished,30361,2530,69.32,1,6,2024
+Abu Dhabi,Al Muroor,3BR,3,4,1720,Unfurnished,182742,15228,106.25,1,8,2025
+Abu Dhabi,Mohammed Bin Zayed City,Villa,5,6,4672,Semi-Furnished,201060,16755,43.04,1,8,2024
+Abu Dhabi,Khalifa City,1BR,1,2,685,Furnished,81432,6786,118.88,4,9,2025
+Ajman,Al Nuaimia,2BR,2,2,1017,Unfurnished,55564,4630,54.64,1,7,2024
+Dubai,Palm Jumeirah,2BR,2,3,1205,Unfurnished,156117,13009,129.56,4,7,2024
+Dubai,Bur Dubai,Studio,0,1,393,Unfurnished,57256,4771,145.69,2,6,2023
+Dubai,Al Nahda,1BR,1,2,922,Furnished,64243,5353,69.68,4,9,2023
+Ajman,Al Nuaimia,3BR,3,4,2006,Semi-Furnished,59544,4962,29.68,1,6,2024
+Dubai,Bur Dubai,1BR,1,1,703,Furnished,117224,9768,166.75,12,5,2023
+Dubai,Deira,1BR,1,2,843,Furnished,81040,6753,96.13,4,7,2025
+Dubai,Deira,2BR,2,3,1211,Furnished,104183,8681,86.03,2,6,2025
+Ras Al Khaimah,Mina Al Arab,Studio,0,1,534,Unfurnished,22844,1903,42.78,4,7,2024
+Dubai,Palm Jumeirah,1BR,1,1,764,Unfurnished,95745,7978,125.32,4,6,2024
+Abu Dhabi,Corniche Area,3BR,3,3,1838,Unfurnished,180411,15034,98.16,12,5,2024
+Abu Dhabi,Saadiyat Island,1BR,1,1,869,Unfurnished,83709,6975,96.33,1,5,2025
+Ajman,Ajman Downtown,Studio,0,1,489,Semi-Furnished,24759,2063,50.63,12,5,2024
+Abu Dhabi,Al Reem Island,2BR,2,3,1053,Semi-Furnished,156794,13066,148.9,12,5,2025
+Abu Dhabi,Al Muroor,1BR,1,2,928,Unfurnished,80133,6677,86.35,2,3,2024
+Dubai,JVC,1BR,1,1,935,Furnished,94765,7897,101.35,12,8,2024
+Sharjah,Al Nahda,1BR,1,2,696,Furnished,29837,2486,42.87,1,4,2024
+Sharjah,Al Nahda,Villa,4,4,2829,Furnished,124624,10385,44.05,1,7,2024
+Sharjah,Al Majaz,1BR,1,2,653,Unfurnished,40284,3357,61.69,1,4,2024
+Dubai,Business Bay,1BR,1,2,941,Furnished,100352,8362,106.64,2,5,2023
+Dubai,Business Bay,Studio,0,1,380,Semi-Furnished,42787,3565,112.6,4,8,2024
+Abu Dhabi,Saadiyat Island,3BR,3,4,1507,Unfurnished,144069,12005,95.6,1,7,2025
+Abu Dhabi,Khalifa City,1BR,1,1,719,Furnished,98226,8185,136.61,12,9,2024
+Dubai,Jumeirah Lake Towers,3BR,3,4,1822,Unfurnished,268869,22405,147.57,1,9,2023
+Abu Dhabi,Khalifa City,1BR,1,2,821,Furnished,83024,6918,101.13,2,5,2024
+Sharjah,Al Majaz,3BR,3,4,1922,Furnished,100852,8404,52.47,4,4,2024
+Abu Dhabi,Saadiyat Island,3BR,3,3,1584,Semi-Furnished,211639,17636,133.61,2,9,2024
+Abu Dhabi,Al Reem Island,1BR,1,2,864,Furnished,105699,8808,122.34,1,5,2024
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,432,Furnished,53537,4461,123.93,1,5,2024
+Dubai,Business Bay,1BR,1,2,771,Unfurnished,74522,6210,96.66,1,5,2023
+Abu Dhabi,Al Reem Island,2BR,2,2,1326,Furnished,147258,12271,111.05,12,3,2023
+Abu Dhabi,Khalifa City,1BR,1,1,849,Unfurnished,59706,4975,70.33,1,3,2025
+Dubai,DIFC,1BR,1,1,820,Furnished,129677,10806,158.14,1,3,2025
+Dubai,Downtown Dubai,2BR,2,3,1091,Furnished,130054,10837,119.21,2,9,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1322,Furnished,158368,13197,119.79,2,9,2024
+Dubai,Al Barsha,Studio,0,1,415,Semi-Furnished,60296,5024,145.29,12,9,2023
+Dubai,DIFC,1BR,1,1,684,Semi-Furnished,113045,9420,165.27,4,8,2025
+Dubai,Business Bay,1BR,1,1,800,Semi-Furnished,116795,9732,145.99,1,9,2024
+Abu Dhabi,Al Muroor,1BR,1,2,826,Semi-Furnished,100534,8377,121.71,2,9,2025
+Abu Dhabi,Al Muroor,1BR,1,2,677,Furnished,83762,6980,123.73,4,6,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,783,Unfurnished,56040,4670,71.57,4,5,2025
+Abu Dhabi,Khalifa City,Villa,3,3,4440,Furnished,330102,27508,74.35,1,7,2024
+Dubai,Business Bay,3BR,3,4,1831,Unfurnished,278137,23178,151.9,2,7,2024
+Sharjah,Al Qasimia,2BR,2,3,1147,Unfurnished,53900,4491,46.99,4,3,2024
+Dubai,DIFC,1BR,1,1,687,Semi-Furnished,94446,7870,137.48,12,4,2024
+Dubai,Palm Jumeirah,1BR,1,2,890,Unfurnished,60650,5054,68.15,2,8,2024
+Dubai,Al Nahda,1BR,1,1,875,Semi-Furnished,78683,6556,89.92,4,3,2025
+Ajman,Ajman Downtown,2BR,2,3,1235,Furnished,37462,3121,30.33,2,7,2024
+Abu Dhabi,Al Reem Island,Studio,0,1,380,Furnished,39319,3276,103.47,2,6,2024
+Dubai,JVC,1BR,1,2,758,Semi-Furnished,105258,8771,138.86,1,9,2025
+Ajman,Al Jurf,1BR,1,1,907,Unfurnished,24222,2018,26.71,4,7,2023
+Dubai,DIFC,3BR,3,4,1884,Furnished,282702,23558,150.05,4,7,2025
+Dubai,JVC,2BR,2,2,1311,Furnished,135660,11305,103.48,1,9,2025
+Dubai,Deira,1BR,1,2,936,Furnished,86790,7232,92.72,1,3,2024
+Ras Al Khaimah,RAK City Centre,1BR,1,1,844,Unfurnished,21129,1760,25.03,1,8,2024
+Abu Dhabi,Al Muroor,1BR,1,2,793,Furnished,58526,4877,73.8,12,6,2025
+Sharjah,Al Majaz,Studio,0,1,566,Furnished,36686,3057,64.82,1,4,2023
+Sharjah,Al Qasimia,3BR,3,4,1921,Semi-Furnished,101778,8481,52.98,12,4,2023
+Abu Dhabi,Al Reem Island,1BR,1,2,764,Furnished,75337,6278,98.61,12,5,2023
+Dubai,Deira,Villa,5,6,3326,Unfurnished,332117,27676,99.85,12,8,2024
+Dubai,Palm Jumeirah,2BR,2,2,1034,Unfurnished,168255,14021,162.72,4,9,2023
+Dubai,Bur Dubai,3BR,3,3,1697,Furnished,228498,19041,134.65,2,6,2023
+Dubai,Deira,1BR,1,1,824,Semi-Furnished,102420,8535,124.3,4,9,2025
+Ajman,Al Jurf,Studio,0,1,431,Furnished,29135,2427,67.6,1,9,2025
+Dubai,Jumeirah Village Triangle,3BR,3,4,1760,Unfurnished,183634,15302,104.34,1,7,2025
+Dubai,Dubai Marina,2BR,2,2,1235,Furnished,145480,12123,117.8,2,4,2023
+Sharjah,Al Qasimia,1BR,1,2,858,Furnished,58070,4839,67.68,2,8,2025
+Dubai,Business Bay,2BR,2,2,1121,Semi-Furnished,118788,9899,105.97,1,4,2024
+Ajman,Al Rashidiya,2BR,2,2,1472,Furnished,50311,4192,34.18,1,5,2025
+Dubai,DIFC,1BR,1,2,749,Furnished,126620,10551,169.05,1,4,2024
+Dubai,Downtown Dubai,Studio,0,1,446,Semi-Furnished,61897,5158,138.78,1,7,2024
+Dubai,Bur Dubai,2BR,2,3,1227,Furnished,109646,9137,89.36,4,9,2024
+Dubai,Palm Jumeirah,2BR,2,2,1112,Unfurnished,98329,8194,88.43,12,4,2025
+Sharjah,Al Taawun,2BR,2,3,1322,Unfurnished,77729,6477,58.8,4,9,2024
+Dubai,Dubai Marina,2BR,2,3,1284,Semi-Furnished,166717,13893,129.84,1,5,2024
+Ras Al Khaimah,Al Hamra,Studio,0,1,504,Semi-Furnished,18058,1504,35.83,1,3,2024
+Abu Dhabi,Saadiyat Island,Studio,0,1,448,Furnished,36533,3044,81.55,12,5,2024
+Dubai,Downtown Dubai,1BR,1,1,761,Semi-Furnished,64134,5344,84.28,1,8,2025
+Dubai,Al Barsha,2BR,2,3,1402,Unfurnished,113610,9467,81.03,1,4,2023
+Sharjah,Al Qasimia,2BR,2,2,1218,Semi-Furnished,48787,4065,40.06,12,5,2023
+Dubai,Dubai Marina,1BR,1,1,820,Semi-Furnished,104625,8718,127.59,1,9,2025
+Dubai,JVC,1BR,1,2,745,Unfurnished,76709,6392,102.97,2,7,2023
+Sharjah,Al Nahda,2BR,2,2,1057,Furnished,55567,4630,52.57,1,7,2024
+Ras Al Khaimah,Mina Al Arab,Studio,0,1,446,Semi-Furnished,15820,1318,35.47,12,5,2023
+Dubai,Dubai Marina,2BR,2,2,1118,Semi-Furnished,197659,16471,176.8,2,9,2024
+Abu Dhabi,Al Reem Island,1BR,1,2,681,Semi-Furnished,76765,6397,112.72,1,3,2025
+Dubai,Jumeirah Village Triangle,2BR,2,3,1157,Semi-Furnished,126417,10534,109.26,1,3,2024
+Dubai,Bur Dubai,1BR,1,2,681,Unfurnished,91919,7659,134.98,1,3,2025
+Dubai,JVC,1BR,1,1,920,Semi-Furnished,81523,6793,88.61,2,9,2024
+Sharjah,Muwaileh,2BR,2,3,1428,Unfurnished,59572,4964,41.72,4,7,2024
+Dubai,Palm Jumeirah,1BR,1,2,922,Furnished,67528,5627,73.24,4,4,2025
+Abu Dhabi,Khalifa City,3BR,3,3,1953,Semi-Furnished,175555,14629,89.89,12,3,2024
+Dubai,Al Nahda,Studio,0,1,457,Unfurnished,40055,3337,87.65,1,9,2024
+Sharjah,Al Taawun,Studio,0,1,523,Unfurnished,29016,2418,55.48,2,5,2025
+Ajman,Al Nuaimia,2BR,2,2,1318,Semi-Furnished,45069,3755,34.19,2,4,2025
+Sharjah,Al Majaz,Villa,3,3,4353,Furnished,156638,13053,35.98,4,8,2023
+Dubai,Bur Dubai,2BR,2,2,1335,Unfurnished,96397,8033,72.21,1,4,2024
+Dubai,JVC,2BR,2,2,1252,Semi-Furnished,161223,13435,128.77,2,6,2024
+Ajman,Al Nuaimia,2BR,2,2,1097,Furnished,55251,4604,50.37,1,6,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,779,Semi-Furnished,125840,10486,161.54,4,6,2024
+Sharjah,Muwaileh,1BR,1,1,887,Semi-Furnished,46310,3859,52.21,1,8,2025
+Sharjah,Al Qasimia,2BR,2,3,1479,Furnished,68431,5702,46.27,1,7,2024
+Sharjah,Muwaileh,3BR,3,3,1777,Unfurnished,104294,8691,58.69,2,3,2025
+Dubai,Deira,Studio,0,1,515,Semi-Furnished,34830,2902,67.63,12,9,2025
+Abu Dhabi,Al Muroor,Villa,3,3,3133,Furnished,184411,15367,58.86,2,9,2025
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1120,Unfurnished,105825,8818,94.49,4,6,2023
+Abu Dhabi,Corniche Area,Studio,0,1,476,Unfurnished,55914,4659,117.47,1,5,2024
+Abu Dhabi,Al Muroor,3BR,3,4,1652,Unfurnished,133004,11083,80.51,4,7,2024
+Dubai,JVC,Studio,0,1,486,Unfurnished,62935,5244,129.5,12,8,2025
+Dubai,Jumeirah Lake Towers,3BR,3,4,1693,Unfurnished,213600,17800,126.17,2,7,2025
+Abu Dhabi,Al Reem Island,1BR,1,2,869,Semi-Furnished,103498,8624,119.1,1,4,2025
+Dubai,Jumeirah Lake Towers,2BR,2,3,1225,Furnished,126039,10503,102.89,1,9,2024
+Dubai,Deira,1BR,1,2,878,Furnished,89452,7454,101.88,1,4,2024
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,826,Furnished,94791,7899,114.76,2,6,2025
+Dubai,Jumeirah Lake Towers,1BR,1,1,924,Unfurnished,66154,5512,71.6,1,3,2024
+Dubai,Downtown Dubai,Studio,0,1,503,Unfurnished,52536,4378,104.45,1,7,2024
+Dubai,Bur Dubai,Studio,0,1,431,Unfurnished,59594,4966,138.27,1,4,2024
+Dubai,Bur Dubai,3BR,3,4,1653,Furnished,231949,19329,140.32,2,7,2023
+Ajman,Al Nuaimia,2BR,2,2,1361,Furnished,67947,5662,49.92,1,5,2025
+Dubai,Dubai Marina,2BR,2,2,1025,Furnished,207123,17260,202.07,2,7,2025
+Dubai,Palm Jumeirah,Villa,3,3,3489,Furnished,567874,47322,162.76,1,9,2024
+Dubai,Deira,1BR,1,2,869,Semi-Furnished,83822,6985,96.46,2,6,2024
+Sharjah,Al Taawun,Studio,0,1,458,Unfurnished,34252,2854,74.79,1,8,2023
+Dubai,Palm Jumeirah,2BR,2,2,1073,Semi-Furnished,178596,14883,166.45,1,9,2024
+Dubai,Bur Dubai,1BR,1,1,941,Semi-Furnished,101821,8485,108.21,2,6,2024
+Abu Dhabi,Corniche Area,3BR,3,4,2032,Unfurnished,212306,17692,104.48,2,6,2025
+Dubai,Bur Dubai,1BR,1,2,765,Semi-Furnished,120826,10068,157.94,4,9,2024
+Dubai,Palm Jumeirah,Villa,4,5,3060,Unfurnished,417474,34789,136.43,4,6,2025
+Dubai,Downtown Dubai,1BR,1,1,896,Unfurnished,66824,5568,74.58,12,9,2024
+Dubai,Palm Jumeirah,1BR,1,1,729,Unfurnished,76168,6347,104.48,2,5,2025
+Dubai,JVC,1BR,1,2,763,Unfurnished,55706,4642,73.01,1,3,2024
+Dubai,Bur Dubai,2BR,2,3,1245,Furnished,172414,14367,138.49,1,6,2023
+Dubai,Deira,1BR,1,2,694,Unfurnished,92196,7683,132.85,4,6,2023
+Ras Al Khaimah,Al Nakheel,Studio,0,1,383,Furnished,23656,1971,61.77,1,4,2023
+Dubai,Jumeirah Lake Towers,1BR,1,1,777,Furnished,64838,5403,83.45,12,6,2023
+Abu Dhabi,Al Reem Island,2BR,2,2,1184,Unfurnished,76168,6347,64.33,2,8,2024
+Dubai,Palm Jumeirah,2BR,2,3,1432,Unfurnished,134597,11216,93.99,12,8,2024
+Sharjah,Al Majaz,1BR,1,2,887,Furnished,52446,4370,59.13,12,8,2024
+Dubai,Al Barsha,1BR,1,1,842,Furnished,116306,9692,138.13,1,5,2025
+Dubai,Al Barsha,1BR,1,2,821,Furnished,124462,10371,151.6,4,9,2024
+Dubai,Dubai Marina,1BR,1,2,924,Semi-Furnished,74505,6208,80.63,2,9,2023
+Ajman,Ajman Downtown,2BR,2,2,1061,Unfurnished,39182,3265,36.93,1,4,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1408,Furnished,100873,8406,71.64,1,7,2024
+Abu Dhabi,Khalifa City,2BR,2,2,1267,Semi-Furnished,141020,11751,111.3,1,5,2025
+Dubai,Bur Dubai,1BR,1,1,837,Semi-Furnished,87057,7254,104.01,1,5,2024
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,472,Furnished,40001,3333,84.75,2,6,2024
+Sharjah,Al Majaz,Studio,0,1,570,Furnished,37234,3102,65.32,4,9,2024
+Dubai,Al Barsha,Studio,0,1,550,Unfurnished,46266,3855,84.12,2,5,2025
+Dubai,Jumeirah Village Triangle,2BR,2,2,1411,Furnished,139503,11625,98.87,1,9,2023
+Abu Dhabi,Al Muroor,Studio,0,1,350,Unfurnished,52014,4334,148.61,1,4,2023
+Dubai,Bur Dubai,1BR,1,2,723,Unfurnished,112190,9349,155.17,1,3,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1118,Furnished,88598,7383,79.25,4,7,2024
+Dubai,Al Barsha,3BR,3,3,1815,Unfurnished,137857,11488,75.95,1,4,2023
+Dubai,Dubai Marina,1BR,1,1,653,Furnished,116837,9736,178.92,1,6,2025
+Dubai,Al Nahda,2BR,2,3,1023,Furnished,150387,12532,147.01,4,5,2025
+Dubai,Al Barsha,Studio,0,1,457,Furnished,54208,4517,118.62,4,8,2023
+Dubai,Palm Jumeirah,2BR,2,2,1488,Furnished,160438,13369,107.82,1,4,2025
+Abu Dhabi,Corniche Area,2BR,2,3,1443,Semi-Furnished,132969,11080,92.15,12,6,2025
+Dubai,Bur Dubai,Studio,0,1,446,Semi-Furnished,35225,2935,78.98,1,7,2024
+Dubai,Jumeirah Village Triangle,1BR,1,1,765,Unfurnished,89932,7494,117.56,2,5,2023
+Dubai,JVC,3BR,3,3,2110,Unfurnished,144799,12066,68.63,4,8,2024
+Dubai,Downtown Dubai,2BR,2,3,1088,Unfurnished,187399,15616,172.24,4,7,2023
+Dubai,Deira,3BR,3,3,1773,Semi-Furnished,199909,16659,112.75,1,9,2024
+Dubai,Bur Dubai,1BR,1,2,665,Furnished,129288,10774,194.42,2,6,2023
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,880,Unfurnished,69830,5819,79.35,1,5,2024
+Abu Dhabi,Khalifa City,Studio,0,1,387,Furnished,62281,5190,160.93,4,7,2025
+Abu Dhabi,Al Reem Island,Studio,0,1,474,Furnished,59946,4995,126.47,1,8,2024
+Dubai,Dubai Marina,Villa,5,5,4568,Unfurnished,312965,26080,68.51,1,4,2024
+Sharjah,Al Nahda,2BR,2,2,1158,Furnished,74775,6231,64.57,2,8,2025
+Dubai,Bur Dubai,Studio,0,1,358,Semi-Furnished,71163,5930,198.78,12,7,2024
+Dubai,Deira,1BR,1,2,826,Furnished,63305,5275,76.64,4,4,2025
+Abu Dhabi,Al Muroor,2BR,2,3,1122,Furnished,104212,8684,92.88,4,6,2024
+Ras Al Khaimah,Mina Al Arab,Villa,4,5,4702,Semi-Furnished,90858,7571,19.32,1,5,2024
+Ajman,Al Nuaimia,1BR,1,2,670,Unfurnished,30916,2576,46.14,2,6,2025
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1153,Furnished,156620,13051,135.84,1,6,2025
+Dubai,Jumeirah Village Triangle,Studio,0,1,451,Furnished,41187,3432,91.32,2,3,2025
+Dubai,Jumeirah Lake Towers,Villa,5,5,4462,Unfurnished,460092,38341,103.11,4,9,2025
+Dubai,Downtown Dubai,2BR,2,2,1410,Unfurnished,161312,13442,114.41,1,6,2024
+Dubai,Jumeirah Lake Towers,2BR,2,3,1081,Semi-Furnished,124248,10354,114.94,2,7,2023
+Ras Al Khaimah,Al Nakheel,1BR,1,2,765,Semi-Furnished,45454,3787,59.42,4,5,2024
+Dubai,Bur Dubai,1BR,1,2,673,Semi-Furnished,119889,9990,178.14,1,6,2025
+Dubai,Business Bay,2BR,2,2,1481,Unfurnished,180119,15009,121.62,12,5,2025
+Ajman,Ajman Downtown,Studio,0,1,390,Semi-Furnished,17926,1493,45.96,2,5,2024
+Dubai,Dubai Marina,3BR,3,3,1401,Semi-Furnished,228803,19066,163.31,2,6,2023
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,384,Unfurnished,47456,3954,123.58,1,9,2024
+Dubai,Business Bay,2BR,2,2,1108,Unfurnished,129565,10797,116.94,12,6,2024
+Sharjah,Al Nahda,1BR,1,1,670,Unfurnished,30009,2500,44.79,1,8,2024
+Dubai,Business Bay,1BR,1,2,698,Unfurnished,92960,7746,133.18,2,8,2025
+Abu Dhabi,Khalifa City,1BR,1,1,651,Semi-Furnished,89575,7464,137.6,4,7,2025
+Dubai,Jumeirah Village Triangle,1BR,1,1,755,Furnished,106833,8902,141.5,1,7,2023
+Abu Dhabi,Khalifa City,1BR,1,2,678,Furnished,92837,7736,136.93,1,9,2025
+Sharjah,Al Majaz,2BR,2,3,1230,Furnished,90077,7506,73.23,2,4,2025
+Dubai,Downtown Dubai,Studio,0,1,407,Furnished,73223,6101,179.91,2,6,2024
+Abu Dhabi,Al Muroor,1BR,1,1,718,Semi-Furnished,60128,5010,83.74,1,3,2025
+Dubai,Business Bay,1BR,1,2,935,Furnished,87345,7278,93.42,2,5,2024
+Dubai,Bur Dubai,Studio,0,1,486,Semi-Furnished,70864,5905,145.81,1,6,2023
+Abu Dhabi,Khalifa City,3BR,3,4,1457,Semi-Furnished,192725,16060,132.28,2,5,2024
+Sharjah,Muwaileh,1BR,1,2,775,Furnished,33915,2826,43.76,12,4,2025
+Sharjah,Muwaileh,2BR,2,3,1099,Furnished,91881,7656,83.6,2,5,2025
+Dubai,Palm Jumeirah,Studio,0,1,422,Furnished,48098,4008,113.98,2,5,2025
+Sharjah,Muwaileh,Studio,0,1,539,Unfurnished,24159,2013,44.82,2,7,2023
+Abu Dhabi,Corniche Area,1BR,1,2,928,Furnished,104125,8677,112.2,2,7,2023
+Dubai,Deira,2BR,2,2,1160,Semi-Furnished,126829,10569,109.34,1,4,2023
+Abu Dhabi,Al Reem Island,1BR,1,2,890,Unfurnished,70121,5843,78.79,12,8,2025
+Dubai,DIFC,2BR,2,2,1246,Furnished,113016,9418,90.7,1,8,2024
+Ras Al Khaimah,Mina Al Arab,2BR,2,3,1150,Unfurnished,35981,2998,31.29,2,7,2023
+Dubai,DIFC,1BR,1,1,918,Unfurnished,55078,4589,60.0,2,5,2025
+Dubai,Al Barsha,Villa,5,6,3926,Unfurnished,195791,16315,49.87,12,6,2025
+Ras Al Khaimah,RAK City Centre,1BR,1,1,741,Semi-Furnished,39215,3267,52.92,2,7,2025
+Dubai,Palm Jumeirah,1BR,1,2,788,Unfurnished,58170,4847,73.82,2,5,2024
+Dubai,DIFC,Studio,0,1,541,Semi-Furnished,74137,6178,137.04,4,4,2024
+Sharjah,Muwaileh,Studio,0,1,414,Unfurnished,28031,2335,67.71,2,4,2024
+Sharjah,Al Qasimia,3BR,3,4,1597,Semi-Furnished,96753,8062,60.58,12,6,2023
+Ajman,Al Jurf,Studio,0,1,553,Semi-Furnished,26445,2203,47.82,12,9,2024
+Dubai,Business Bay,Villa,5,6,3172,Furnished,505330,42110,159.31,12,5,2024
+Dubai,Downtown Dubai,Studio,0,1,576,Unfurnished,68839,5736,119.51,1,4,2024
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,674,Unfurnished,86901,7241,128.93,1,8,2025
+Sharjah,Al Qasimia,2BR,2,2,1047,Furnished,64855,5404,61.94,4,6,2025
+Abu Dhabi,Al Reem Island,1BR,1,1,718,Semi-Furnished,66398,5533,92.48,4,4,2023
+Sharjah,Al Qasimia,1BR,1,2,738,Furnished,56842,4736,77.02,2,9,2023
+Dubai,Downtown Dubai,Studio,0,1,364,Semi-Furnished,49184,4098,135.12,4,3,2024
+Sharjah,Al Majaz,1BR,1,2,665,Furnished,32385,2698,48.7,4,7,2023
+Dubai,DIFC,1BR,1,1,706,Semi-Furnished,83307,6942,118.0,2,7,2024
+Sharjah,Al Qasimia,1BR,1,1,887,Unfurnished,27513,2292,31.02,1,3,2024
+Dubai,Al Nahda,2BR,2,3,1100,Semi-Furnished,188509,15709,171.37,1,4,2024
+Ajman,Al Rashidiya,1BR,1,2,729,Unfurnished,27980,2331,38.38,2,8,2025
+Dubai,JVC,Villa,3,4,3806,Furnished,384798,32066,101.1,1,7,2023
+Dubai,Dubai Marina,2BR,2,3,1197,Unfurnished,174654,14554,145.91,12,7,2024
+Dubai,Jumeirah Lake Towers,3BR,3,4,2196,Furnished,205977,17164,93.8,1,6,2023
+Dubai,Al Barsha,Villa,4,5,4835,Furnished,296306,24692,61.28,2,4,2024
+Dubai,Al Barsha,Studio,0,1,507,Unfurnished,37993,3166,74.94,4,9,2023
+Sharjah,Muwaileh,2BR,2,2,1426,Unfurnished,56779,4731,39.82,1,4,2025
+Dubai,JVC,2BR,2,2,1165,Unfurnished,114059,9504,97.9,2,5,2025
+Ras Al Khaimah,Mina Al Arab,2BR,2,3,1049,Unfurnished,43492,3624,41.46,12,3,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1074,Unfurnished,121157,10096,112.81,12,5,2025
+Abu Dhabi,Al Muroor,1BR,1,2,909,Furnished,77691,6474,85.47,2,5,2024
+Abu Dhabi,Corniche Area,1BR,1,2,744,Furnished,81639,6803,109.73,12,5,2024
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,871,Unfurnished,68256,5688,78.37,2,8,2024
+Dubai,Palm Jumeirah,1BR,1,1,939,Furnished,129457,10788,137.87,1,8,2025
+Ajman,Ajman Downtown,Studio,0,1,548,Unfurnished,16763,1396,30.59,1,8,2025
+Sharjah,Muwaileh,3BR,3,4,2131,Furnished,105295,8774,49.41,2,6,2023
+Sharjah,Al Taawun,3BR,3,4,1406,Semi-Furnished,115197,9599,81.93,2,8,2023
+Dubai,Al Barsha,Studio,0,1,457,Furnished,50493,4207,110.49,2,7,2024
+Dubai,JVC,1BR,1,1,912,Unfurnished,97578,8131,106.99,2,4,2024
+Sharjah,Al Taawun,2BR,2,3,1280,Furnished,89330,7444,69.79,1,9,2024
+Dubai,JVC,Studio,0,1,562,Unfurnished,55698,4641,99.11,2,4,2025
+Dubai,Downtown Dubai,Studio,0,1,553,Semi-Furnished,73863,6155,133.57,2,6,2023
+Dubai,Downtown Dubai,3BR,3,4,1635,Semi-Furnished,291564,24297,178.33,2,6,2024
+Sharjah,Al Qasimia,2BR,2,3,1256,Unfurnished,52178,4348,41.54,1,7,2024
+Abu Dhabi,Al Reem Island,Studio,0,1,591,Unfurnished,34519,2876,58.41,4,6,2024
+Dubai,Palm Jumeirah,2BR,2,2,1138,Furnished,210763,17563,185.2,2,8,2024
+Dubai,Palm Jumeirah,1BR,1,1,885,Unfurnished,105721,8810,119.46,4,8,2025
+Dubai,Bur Dubai,1BR,1,1,835,Unfurnished,78664,6555,94.21,2,5,2023
+Abu Dhabi,Saadiyat Island,1BR,1,1,882,Unfurnished,94553,7879,107.2,1,3,2024
+Ras Al Khaimah,RAK City Centre,1BR,1,2,855,Unfurnished,23622,1968,27.63,2,8,2023
+Dubai,JVC,1BR,1,2,845,Unfurnished,60534,5044,71.64,1,3,2024
+Ras Al Khaimah,Mina Al Arab,Studio,0,1,580,Furnished,33321,2776,57.45,2,3,2025
+Ajman,Al Jurf,2BR,2,2,1144,Unfurnished,36536,3044,31.94,2,4,2024
+Dubai,Dubai Marina,Studio,0,1,450,Semi-Furnished,45715,3809,101.59,1,8,2025
+Dubai,Deira,2BR,2,3,1388,Semi-Furnished,164372,13697,118.42,1,5,2025
+Dubai,Business Bay,2BR,2,3,1036,Unfurnished,130117,10843,125.6,4,3,2024
+Abu Dhabi,Al Muroor,Studio,0,1,504,Unfurnished,52431,4369,104.03,2,3,2025
+Sharjah,Al Nahda,2BR,2,3,1391,Unfurnished,55890,4657,40.18,4,3,2024
+Dubai,Jumeirah Village Triangle,Studio,0,1,519,Furnished,62796,5233,120.99,12,8,2025
+Dubai,Al Barsha,Studio,0,1,411,Unfurnished,40183,3348,97.77,1,3,2024
+Abu Dhabi,Corniche Area,2BR,2,3,1331,Semi-Furnished,113569,9464,85.33,2,6,2024
+Dubai,Al Barsha,Studio,0,1,357,Unfurnished,39213,3267,109.84,1,9,2023
+Ras Al Khaimah,Al Nakheel,2BR,2,3,1427,Furnished,50671,4222,35.51,1,3,2025
+Dubai,Al Barsha,2BR,2,2,1421,Unfurnished,134112,11176,94.38,12,6,2024
+Ajman,Al Jurf,1BR,1,2,868,Semi-Furnished,23084,1923,26.59,4,6,2025
+Dubai,Al Barsha,1BR,1,2,824,Unfurnished,103506,8625,125.61,4,8,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,3,1302,Unfurnished,147178,12264,113.04,2,4,2024
+Sharjah,Al Nahda,Studio,0,1,420,Furnished,30630,2552,72.93,2,6,2024
+Ajman,Ajman Downtown,1BR,1,1,742,Unfurnished,20686,1723,27.88,4,4,2023
+Dubai,JVC,2BR,2,2,1140,Unfurnished,168683,14056,147.97,1,9,2025
+Sharjah,Muwaileh,Studio,0,1,539,Semi-Furnished,29330,2444,54.42,2,9,2025
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1076,Furnished,115685,9640,107.51,4,6,2025
+Dubai,Downtown Dubai,3BR,3,3,1972,Furnished,247826,20652,125.67,4,5,2025
+Ajman,Ajman Downtown,1BR,1,2,814,Semi-Furnished,20707,1725,25.44,1,3,2024
+Abu Dhabi,Khalifa City,1BR,1,2,701,Unfurnished,98137,8178,140.0,2,9,2023
+Dubai,Deira,2BR,2,2,1085,Furnished,105874,8822,97.58,1,8,2024
+Dubai,Al Barsha,2BR,2,2,1153,Furnished,188981,15748,163.9,1,8,2023
+Abu Dhabi,Saadiyat Island,Villa,5,5,2912,Furnished,445426,37118,152.96,4,4,2025
+Dubai,Dubai Marina,2BR,2,2,1076,Furnished,172270,14355,160.1,2,5,2024
+Sharjah,Al Majaz,2BR,2,2,1400,Semi-Furnished,58845,4903,42.03,1,6,2024
+Abu Dhabi,Khalifa City,1BR,1,1,865,Semi-Furnished,80835,6736,93.45,2,4,2025
+Dubai,Downtown Dubai,2BR,2,2,1152,Unfurnished,122909,10242,106.69,1,5,2024
+Abu Dhabi,Corniche Area,2BR,2,2,1441,Semi-Furnished,84456,7038,58.61,4,4,2024
+Dubai,Dubai Marina,Studio,0,1,501,Unfurnished,43688,3640,87.2,1,7,2024
+Dubai,Business Bay,2BR,2,2,1322,Unfurnished,180018,15001,136.17,4,6,2024
+Dubai,Downtown Dubai,3BR,3,4,1993,Furnished,288537,24044,144.78,2,6,2024
+Dubai,Jumeirah Lake Towers,1BR,1,1,939,Furnished,136413,11367,145.27,4,6,2024
+Dubai,Bur Dubai,Studio,0,1,379,Furnished,59637,4969,157.35,1,6,2024
+Dubai,Palm Jumeirah,Studio,0,1,429,Unfurnished,71349,5945,166.31,12,5,2025
+Dubai,Jumeirah Lake Towers,2BR,2,2,1411,Furnished,113708,9475,80.59,4,4,2024
+Dubai,Jumeirah Lake Towers,2BR,2,3,1384,Unfurnished,119207,9933,86.13,2,3,2024
+Sharjah,Al Nahda,1BR,1,1,698,Unfurnished,40893,3407,58.59,4,5,2024
+Ajman,Al Nuaimia,Studio,0,1,553,Unfurnished,14047,1170,25.4,1,8,2023
+Dubai,Deira,1BR,1,1,686,Unfurnished,88551,7379,129.08,2,7,2025
+Dubai,Dubai Marina,1BR,1,1,669,Semi-Furnished,87386,7282,130.62,4,6,2025
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,525,Unfurnished,44378,3698,84.53,2,6,2023
+Sharjah,Al Taawun,2BR,2,2,1110,Unfurnished,52884,4407,47.64,1,3,2024
+Dubai,Palm Jumeirah,2BR,2,2,1104,Unfurnished,89331,7444,80.92,1,3,2025
+Dubai,Al Barsha,Studio,0,1,518,Furnished,45967,3830,88.74,1,6,2024
+Ajman,Al Jurf,1BR,1,2,857,Semi-Furnished,27052,2254,31.57,4,8,2024
+Dubai,Jumeirah Lake Towers,Villa,3,3,2776,Unfurnished,329457,27454,118.68,2,7,2024
+Sharjah,Al Nahda,Villa,4,5,3789,Unfurnished,115169,9597,30.4,4,3,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,794,Furnished,107390,8949,135.25,2,5,2023
+Dubai,Dubai Marina,2BR,2,2,1007,Semi-Furnished,103746,8645,103.02,1,7,2024
+Dubai,DIFC,2BR,2,3,1131,Furnished,181507,15125,160.48,4,3,2025
+Sharjah,Al Taawun,Villa,4,5,4277,Unfurnished,127965,10663,29.92,1,4,2023
+Ras Al Khaimah,Al Hamra,1BR,1,2,657,Unfurnished,42412,3534,64.55,2,5,2024
+Abu Dhabi,Al Muroor,Studio,0,1,406,Semi-Furnished,40037,3336,98.61,12,8,2025
+Dubai,JVC,1BR,1,1,845,Unfurnished,62612,5217,74.1,4,3,2025
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,502,Unfurnished,54442,4536,108.45,12,8,2024
+Sharjah,Al Majaz,1BR,1,2,866,Unfurnished,43454,3621,50.18,1,6,2024
+Dubai,Al Barsha,2BR,2,3,1296,Semi-Furnished,186523,15543,143.92,1,4,2023
+Sharjah,Al Majaz,Studio,0,1,524,Semi-Furnished,27386,2282,52.26,4,7,2024
+Dubai,DIFC,2BR,2,3,1019,Unfurnished,99274,8272,97.42,1,8,2024
+Dubai,Downtown Dubai,3BR,3,4,1652,Unfurnished,221549,18462,134.11,4,9,2023
+Sharjah,Al Majaz,1BR,1,2,658,Semi-Furnished,42260,3521,64.22,1,7,2024
+Ajman,Al Rashidiya,2BR,2,3,1003,Unfurnished,49194,4099,49.05,4,9,2024
+Sharjah,Al Majaz,Studio,0,1,488,Semi-Furnished,21994,1832,45.07,1,6,2024
+Abu Dhabi,Khalifa City,3BR,3,3,1674,Unfurnished,171260,14271,102.31,2,4,2024
+Dubai,Jumeirah Lake Towers,2BR,2,2,1142,Furnished,117617,9801,102.99,1,8,2025
+Ajman,Al Rashidiya,Studio,0,1,357,Unfurnished,22960,1913,64.31,2,8,2025
+Abu Dhabi,Corniche Area,2BR,2,2,1288,Unfurnished,75560,6296,58.66,1,4,2025
+Dubai,Dubai Marina,3BR,3,4,1598,Unfurnished,244476,20373,152.99,2,8,2023
+Sharjah,Al Qasimia,1BR,1,1,737,Semi-Furnished,28061,2338,38.07,4,6,2023
+Dubai,DIFC,1BR,1,2,710,Semi-Furnished,61334,5111,86.39,12,7,2023
+Dubai,Al Barsha,1BR,1,1,859,Semi-Furnished,105383,8781,122.68,1,4,2024
+Abu Dhabi,Corniche Area,Studio,0,1,420,Semi-Furnished,62674,5222,149.22,2,9,2024
+Dubai,JVC,1BR,1,1,771,Furnished,98472,8206,127.72,2,9,2024
+Sharjah,Al Majaz,1BR,1,2,701,Furnished,41586,3465,59.32,12,4,2025
+Sharjah,Al Qasimia,2BR,2,3,1109,Furnished,88041,7336,79.39,1,3,2023
+Abu Dhabi,Al Muroor,2BR,2,2,1495,Semi-Furnished,139382,11615,93.23,2,6,2025
+Dubai,Downtown Dubai,Studio,0,1,448,Furnished,38783,3231,86.57,2,3,2024
+Sharjah,Muwaileh,1BR,1,2,743,Furnished,37312,3109,50.22,2,8,2025
+Dubai,Jumeirah Lake Towers,1BR,1,2,919,Unfurnished,90758,7563,98.76,1,9,2024
+Dubai,Business Bay,Studio,0,1,491,Furnished,52066,4338,106.04,1,3,2024
+Ajman,Al Rashidiya,3BR,3,4,2118,Furnished,82751,6895,39.07,1,5,2024
+Abu Dhabi,Khalifa City,2BR,2,2,1072,Semi-Furnished,120993,10082,112.87,2,4,2023
+Sharjah,Al Nahda,Studio,0,1,555,Furnished,31472,2622,56.71,1,9,2023
+Dubai,Jumeirah Village Triangle,1BR,1,2,768,Unfurnished,78195,6516,101.82,2,7,2025
+Ajman,Al Nuaimia,3BR,3,3,2190,Unfurnished,69545,5795,31.76,4,6,2023
+Abu Dhabi,Al Reem Island,Studio,0,1,406,Furnished,48114,4009,118.51,12,9,2025
+Abu Dhabi,Saadiyat Island,2BR,2,2,1364,Semi-Furnished,140281,11690,102.85,4,7,2025
+Abu Dhabi,Al Muroor,1BR,1,2,812,Semi-Furnished,56566,4713,69.66,2,8,2025
+Abu Dhabi,Al Reem Island,2BR,2,3,1117,Semi-Furnished,83482,6956,74.74,2,5,2024
+Dubai,Deira,1BR,1,2,675,Unfurnished,67755,5646,100.38,4,5,2024
+Dubai,Al Barsha,3BR,3,3,1652,Furnished,189038,15753,114.43,4,5,2025
+Dubai,Bur Dubai,Studio,0,1,449,Unfurnished,58999,4916,131.4,1,6,2024
+Dubai,DIFC,1BR,1,1,907,Unfurnished,109238,9103,120.44,12,4,2024
+Dubai,Dubai Marina,2BR,2,3,1386,Semi-Furnished,180839,15069,130.48,2,5,2023
+Dubai,Jumeirah Lake Towers,2BR,2,2,1333,Unfurnished,163182,13598,122.42,1,7,2024
+Dubai,Jumeirah Lake Towers,1BR,1,2,672,Unfurnished,100798,8399,150.0,2,3,2025
+Abu Dhabi,Al Muroor,2BR,2,3,1248,Semi-Furnished,126401,10533,101.28,1,6,2024
+Ajman,Al Nuaimia,Villa,4,4,3569,Furnished,81770,6814,22.91,4,7,2023
+Dubai,Bur Dubai,3BR,3,3,2181,Unfurnished,137928,11494,63.24,12,8,2024
+Dubai,Al Nahda,2BR,2,2,1090,Furnished,190968,15914,175.2,4,3,2024
+Sharjah,Al Taawun,3BR,3,4,1473,Semi-Furnished,102754,8562,69.76,12,9,2024
+Ajman,Ajman Downtown,2BR,2,3,1197,Semi-Furnished,59578,4964,49.77,1,8,2025
+Dubai,Jumeirah Lake Towers,1BR,1,2,937,Furnished,77753,6479,82.98,12,4,2023
+Dubai,Dubai Marina,Studio,0,1,503,Unfurnished,64544,5378,128.32,1,7,2025
+Dubai,Palm Jumeirah,2BR,2,3,1064,Semi-Furnished,89703,7475,84.31,1,3,2023
+Abu Dhabi,Corniche Area,2BR,2,3,1490,Unfurnished,126248,10520,84.73,2,3,2024
+Dubai,Bur Dubai,3BR,3,3,2042,Semi-Furnished,228357,19029,111.83,1,3,2024
+Ras Al Khaimah,RAK City Centre,2BR,2,3,1229,Furnished,62865,5238,51.15,1,8,2023
+Dubai,Bur Dubai,3BR,3,4,1972,Unfurnished,258381,21531,131.02,1,8,2025
+Abu Dhabi,Saadiyat Island,Studio,0,1,582,Furnished,45629,3802,78.4,2,7,2023
+Dubai,Al Nahda,Studio,0,1,508,Unfurnished,38963,3246,76.7,4,8,2024
+Dubai,Business Bay,1BR,1,2,766,Unfurnished,97856,8154,127.75,2,7,2025
+Dubai,Deira,Studio,0,1,471,Unfurnished,52344,4362,111.13,12,9,2025
+Abu Dhabi,Al Muroor,1BR,1,1,817,Semi-Furnished,99180,8265,121.4,2,7,2024
+Dubai,Jumeirah Lake Towers,2BR,2,2,1169,Furnished,210881,17573,180.39,2,5,2024
+Dubai,Business Bay,2BR,2,2,1341,Unfurnished,144372,12031,107.66,2,4,2024
+Dubai,Al Nahda,3BR,3,3,1790,Furnished,169997,14166,94.97,2,8,2023
+Dubai,Business Bay,Studio,0,1,483,Semi-Furnished,74272,6189,153.77,4,3,2024
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,813,Furnished,107228,8935,131.89,2,3,2024
+Dubai,Bur Dubai,1BR,1,1,670,Semi-Furnished,85974,7164,128.32,1,7,2024
+Dubai,Deira,2BR,2,2,1180,Furnished,114148,9512,96.74,4,4,2025
+Abu Dhabi,Corniche Area,1BR,1,1,708,Furnished,106737,8894,150.76,1,5,2024
+Dubai,Jumeirah Lake Towers,Studio,0,1,363,Furnished,48383,4031,133.29,4,5,2025
+Sharjah,Al Qasimia,Studio,0,1,375,Furnished,26838,2236,71.57,12,5,2024
+Ras Al Khaimah,Al Nakheel,2BR,2,2,1146,Furnished,67108,5592,58.56,12,3,2025
+Dubai,Al Barsha,1BR,1,1,810,Semi-Furnished,108805,9067,134.33,2,9,2023
+Dubai,Jumeirah Lake Towers,1BR,1,1,726,Furnished,129737,10811,178.7,4,4,2024
+Dubai,Dubai Marina,2BR,2,3,1066,Semi-Furnished,130366,10863,122.29,2,9,2025
+Dubai,Downtown Dubai,2BR,2,2,1262,Furnished,193833,16152,153.59,4,7,2025
+Abu Dhabi,Al Reem Island,3BR,3,4,1881,Furnished,246753,20562,131.18,1,9,2025
+Abu Dhabi,Al Muroor,Villa,4,4,3906,Semi-Furnished,175256,14604,44.87,1,9,2024
+Dubai,Business Bay,2BR,2,2,1136,Furnished,215504,17958,189.7,2,4,2025
+Abu Dhabi,Al Reem Island,2BR,2,2,1111,Unfurnished,121732,10144,109.57,1,9,2023
+Dubai,Deira,1BR,1,1,721,Furnished,105834,8819,146.79,12,3,2024
+Sharjah,Al Nahda,1BR,1,2,666,Semi-Furnished,50417,4201,75.7,4,6,2025
+Ajman,Al Jurf,1BR,1,1,770,Unfurnished,32599,2716,42.34,2,8,2024
+Sharjah,Al Qasimia,Studio,0,1,361,Unfurnished,17054,1421,47.24,4,3,2025
+Dubai,JVC,1BR,1,2,659,Furnished,74058,6171,112.38,2,7,2024
+Abu Dhabi,Corniche Area,2BR,2,2,1456,Furnished,130139,10844,89.38,2,7,2024
+Abu Dhabi,Al Reem Island,2BR,2,2,1438,Furnished,166560,13880,115.83,1,3,2025
+Ras Al Khaimah,Mina Al Arab,Studio,0,1,418,Semi-Furnished,25444,2120,60.87,2,4,2023
+Ajman,Al Nuaimia,1BR,1,1,687,Unfurnished,24142,2011,35.14,1,7,2024
+Ajman,Ajman Downtown,1BR,1,1,793,Unfurnished,21983,1831,27.72,1,3,2025
+Abu Dhabi,Corniche Area,Studio,0,1,563,Furnished,43647,3637,77.53,2,3,2025
+Dubai,Dubai Marina,2BR,2,3,1066,Furnished,129608,10800,121.58,1,9,2025
+Abu Dhabi,Saadiyat Island,Studio,0,1,365,Unfurnished,53737,4478,147.22,1,7,2024
+Abu Dhabi,Al Muroor,1BR,1,1,907,Furnished,65209,5434,71.9,4,5,2025
+Sharjah,Al Majaz,2BR,2,2,1124,Unfurnished,55732,4644,49.58,2,9,2025
+Sharjah,Al Nahda,1BR,1,2,857,Furnished,42003,3500,49.01,1,7,2025
+Sharjah,Muwaileh,2BR,2,2,1153,Unfurnished,40209,3350,34.87,1,7,2024
+Dubai,Jumeirah Village Triangle,Villa,3,4,4742,Unfurnished,363011,30250,76.55,1,5,2025
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1478,Unfurnished,75329,6277,50.97,1,9,2024
+Dubai,JVC,3BR,3,3,2072,Furnished,154762,12896,74.69,2,9,2023
+Dubai,Al Barsha,Studio,0,1,444,Unfurnished,69763,5813,157.12,2,8,2023
+Dubai,Deira,2BR,2,2,1217,Furnished,186389,15532,153.15,2,5,2024
+Ajman,Al Rashidiya,Studio,0,1,389,Semi-Furnished,16748,1395,43.05,12,3,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1335,Semi-Furnished,79968,6664,59.9,1,4,2024
+Abu Dhabi,Al Muroor,Studio,0,1,572,Furnished,64551,5379,112.85,1,4,2024
+Sharjah,Al Nahda,1BR,1,1,786,Furnished,29231,2435,37.19,2,3,2024
+Abu Dhabi,Khalifa City,Villa,5,6,3091,Unfurnished,302645,25220,97.91,12,9,2023
+Sharjah,Al Taawun,Villa,5,5,4304,Semi-Furnished,125158,10429,29.08,12,7,2024
+Dubai,Business Bay,3BR,3,3,1982,Furnished,172694,14391,87.13,2,4,2024
+Dubai,Bur Dubai,3BR,3,3,2085,Semi-Furnished,188561,15713,90.44,1,7,2025
+Abu Dhabi,Al Muroor,2BR,2,2,1307,Unfurnished,94689,7890,72.45,1,8,2023
+Dubai,Palm Jumeirah,1BR,1,1,824,Semi-Furnished,108221,9018,131.34,12,6,2025
+Dubai,DIFC,Studio,0,1,409,Furnished,70626,5885,172.68,2,9,2024
+Dubai,Al Nahda,Villa,4,4,4436,Unfurnished,324490,27040,73.15,2,8,2025
+Sharjah,Al Qasimia,Villa,4,4,2524,Unfurnished,83883,6990,33.23,2,8,2024
+Abu Dhabi,Saadiyat Island,Studio,0,1,555,Unfurnished,38559,3213,69.48,1,7,2024
+Dubai,Business Bay,3BR,3,4,1790,Unfurnished,273285,22773,152.67,4,4,2023
+Sharjah,Muwaileh,1BR,1,2,832,Unfurnished,35916,2993,43.17,2,5,2023
+Dubai,Palm Jumeirah,Studio,0,1,569,Unfurnished,32427,2702,56.99,1,9,2024
+Abu Dhabi,Al Reem Island,2BR,2,3,1193,Semi-Furnished,116691,9724,97.81,1,6,2023
+Dubai,Jumeirah Lake Towers,1BR,1,1,865,Furnished,67235,5602,77.73,1,5,2024
+Dubai,Dubai Marina,1BR,1,2,812,Furnished,136233,11352,167.77,4,9,2024
+Dubai,JVC,1BR,1,1,704,Unfurnished,70522,5876,100.17,12,3,2024
+Dubai,Jumeirah Village Triangle,2BR,2,2,1234,Unfurnished,173667,14472,140.74,4,3,2024
+Abu Dhabi,Khalifa City,2BR,2,2,1243,Furnished,169174,14097,136.1,1,9,2024
+Dubai,JVC,Villa,3,3,4190,Semi-Furnished,375078,31256,89.52,4,6,2023
+Sharjah,Al Nahda,2BR,2,2,1204,Furnished,55924,4660,46.45,2,9,2024
+Abu Dhabi,Al Reem Island,Studio,0,1,522,Semi-Furnished,29920,2493,57.32,4,9,2025
+Dubai,Jumeirah Lake Towers,Studio,0,1,387,Unfurnished,39630,3302,102.4,12,4,2024
+Ras Al Khaimah,Al Hamra,1BR,1,2,673,Unfurnished,43238,3603,64.25,1,6,2025
+Dubai,Jumeirah Lake Towers,Studio,0,1,568,Semi-Furnished,75753,6312,133.37,12,5,2024
+Dubai,DIFC,Studio,0,1,426,Furnished,73880,6156,173.43,4,7,2024
+Dubai,Jumeirah Lake Towers,1BR,1,2,812,Semi-Furnished,111791,9315,137.67,4,9,2025
+Dubai,Downtown Dubai,1BR,1,1,845,Furnished,114679,9556,135.71,4,3,2025
+Abu Dhabi,Khalifa City,Studio,0,1,533,Unfurnished,32087,2673,60.2,1,5,2025
+Abu Dhabi,Al Muroor,3BR,3,4,1527,Unfurnished,178258,14854,116.74,1,9,2024
+Abu Dhabi,Corniche Area,Studio,0,1,378,Semi-Furnished,51339,4278,135.82,4,4,2025
+Dubai,Al Barsha,2BR,2,3,1465,Furnished,104679,8723,71.45,4,3,2025
+Dubai,Al Barsha,1BR,1,1,912,Unfurnished,68833,5736,75.47,12,4,2024
+Dubai,Deira,2BR,2,3,1192,Furnished,113994,9499,95.63,4,3,2023
+Ajman,Al Jurf,2BR,2,2,1135,Furnished,62817,5234,55.35,2,9,2024
+Dubai,Al Nahda,Villa,5,5,3077,Semi-Furnished,484701,40391,157.52,1,3,2024
+Dubai,Dubai Marina,Studio,0,1,436,Unfurnished,58177,4848,133.43,2,6,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,763,Unfurnished,114920,9576,150.62,12,5,2024
+Abu Dhabi,Al Muroor,Studio,0,1,557,Semi-Furnished,34495,2874,61.93,1,5,2025
+Ajman,Al Jurf,1BR,1,2,884,Furnished,44542,3711,50.39,1,3,2025
+Sharjah,Muwaileh,2BR,2,3,1345,Furnished,51879,4323,38.57,12,8,2024
+Abu Dhabi,Corniche Area,1BR,1,1,761,Unfurnished,82833,6902,108.85,12,5,2024
+Dubai,Al Nahda,1BR,1,2,749,Semi-Furnished,86470,7205,115.45,2,4,2025
+Dubai,Al Barsha,2BR,2,2,1092,Unfurnished,115531,9627,105.8,2,4,2024
+Dubai,Dubai Marina,Studio,0,1,540,Furnished,44900,3741,83.15,1,9,2025
+Abu Dhabi,Corniche Area,3BR,3,4,2091,Semi-Furnished,149670,12472,71.58,2,8,2025
+Sharjah,Al Taawun,Villa,5,6,4116,Unfurnished,136792,11399,33.23,4,9,2024
+Dubai,Dubai Marina,Villa,5,6,3322,Furnished,555294,46274,167.16,1,3,2025
+Abu Dhabi,Al Reem Island,Studio,0,1,598,Furnished,48297,4024,80.76,1,4,2024
+Dubai,Jumeirah Lake Towers,1BR,1,1,922,Furnished,66629,5552,72.27,2,4,2023
+Dubai,Palm Jumeirah,2BR,2,2,1378,Unfurnished,105234,8769,76.37,2,7,2025
+Sharjah,Al Nahda,1BR,1,2,915,Unfurnished,41702,3475,45.58,2,7,2025
+Dubai,Business Bay,1BR,1,2,947,Semi-Furnished,117281,9773,123.84,1,4,2025
+Ajman,Ajman Downtown,1BR,1,2,900,Furnished,28381,2365,31.53,1,6,2024
+Dubai,Deira,2BR,2,3,1445,Semi-Furnished,134469,11205,93.06,4,4,2023
+Dubai,Al Barsha,1BR,1,1,942,Unfurnished,65638,5469,69.68,4,5,2023
+Ajman,Al Rashidiya,Villa,4,5,4452,Unfurnished,119377,9948,26.81,2,9,2024
+Sharjah,Muwaileh,Studio,0,1,508,Semi-Furnished,33525,2793,65.99,2,6,2024
+Abu Dhabi,Saadiyat Island,2BR,2,2,1201,Furnished,102379,8531,85.24,2,4,2024
+Dubai,Dubai Marina,1BR,1,2,914,Furnished,90225,7518,98.71,2,8,2025
+Sharjah,Al Taawun,1BR,1,2,734,Semi-Furnished,34326,2860,46.77,1,6,2025
+Abu Dhabi,Khalifa City,3BR,3,4,1965,Semi-Furnished,200274,16689,101.92,2,9,2025
+Dubai,Deira,1BR,1,1,799,Unfurnished,60067,5005,75.18,4,9,2024
+Abu Dhabi,Khalifa City,Villa,4,5,2822,Semi-Furnished,414082,34506,146.73,1,9,2024
+Dubai,JVC,Studio,0,1,421,Unfurnished,51928,4327,123.34,4,7,2025
+Dubai,JVC,3BR,3,3,1980,Unfurnished,271294,22607,137.02,2,4,2024
+Dubai,Dubai Marina,Studio,0,1,567,Unfurnished,46193,3849,81.47,1,5,2024
+Dubai,Al Barsha,3BR,3,4,1797,Furnished,272934,22744,151.88,1,3,2025
+Dubai,Deira,1BR,1,2,898,Furnished,134085,11173,149.32,2,8,2024
+Abu Dhabi,Al Reem Island,2BR,2,2,1070,Semi-Furnished,117821,9818,110.11,4,6,2023
+Abu Dhabi,Khalifa City,2BR,2,3,1138,Furnished,138244,11520,121.48,2,5,2024
+Dubai,Bur Dubai,2BR,2,3,1091,Furnished,185683,15473,170.2,2,7,2025
+Dubai,Al Barsha,2BR,2,2,1227,Semi-Furnished,149754,12479,122.05,2,6,2023
+Dubai,Deira,3BR,3,3,1774,Furnished,212414,17701,119.74,4,9,2024
+Sharjah,Al Taawun,1BR,1,2,836,Furnished,45188,3765,54.05,4,9,2025
+Sharjah,Al Majaz,Villa,3,4,4678,Unfurnished,128135,10677,27.39,1,4,2024
+Dubai,Business Bay,1BR,1,1,809,Semi-Furnished,76962,6413,95.13,1,5,2023
+Dubai,Bur Dubai,1BR,1,1,877,Furnished,126487,10540,144.23,1,9,2025
+Dubai,DIFC,2BR,2,3,1493,Furnished,208712,17392,139.79,1,8,2025
+Dubai,Dubai Marina,3BR,3,3,1856,Unfurnished,268482,22373,144.66,1,3,2023
+Sharjah,Al Nahda,2BR,2,3,1186,Semi-Furnished,48103,4008,40.56,2,9,2023
+Dubai,Dubai Marina,Studio,0,1,497,Furnished,37997,3166,76.45,4,7,2025
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,3,1008,Furnished,155484,12957,154.25,1,6,2025
+Sharjah,Al Taawun,Studio,0,1,558,Semi-Furnished,19339,1611,34.66,12,3,2025
+Ras Al Khaimah,Mina Al Arab,2BR,2,2,1306,Semi-Furnished,50778,4231,38.88,4,4,2024
+Abu Dhabi,Al Reem Island,2BR,2,3,1340,Furnished,122046,10170,91.08,4,9,2024
+Dubai,DIFC,1BR,1,1,664,Semi-Furnished,97822,8151,147.32,4,8,2024
+Abu Dhabi,Khalifa City,Studio,0,1,568,Unfurnished,50511,4209,88.93,12,3,2024
+Dubai,DIFC,2BR,2,3,1430,Unfurnished,93484,7790,65.37,4,6,2025
+Abu Dhabi,Saadiyat Island,3BR,3,4,1631,Semi-Furnished,119562,9963,73.31,4,6,2024
+Sharjah,Al Qasimia,Studio,0,1,398,Furnished,30152,2512,75.76,2,6,2024
+Dubai,Jumeirah Village Triangle,1BR,1,1,701,Unfurnished,104244,8687,148.71,2,6,2025
+Abu Dhabi,Mohammed Bin Zayed City,3BR,3,4,2131,Unfurnished,137268,11439,64.41,1,9,2023
+Sharjah,Muwaileh,Studio,0,1,561,Furnished,35598,2966,63.45,1,3,2025
+Dubai,Jumeirah Village Triangle,3BR,3,4,1658,Unfurnished,197396,16449,119.06,2,6,2023
+Abu Dhabi,Corniche Area,Studio,0,1,494,Furnished,53585,4465,108.47,2,4,2025
+Sharjah,Al Majaz,3BR,3,3,1798,Unfurnished,64432,5369,35.84,12,4,2024
+Dubai,Dubai Marina,3BR,3,4,1861,Semi-Furnished,194889,16240,104.72,1,7,2025
+Dubai,Al Nahda,Villa,4,5,4095,Unfurnished,304786,25398,74.43,1,6,2024
+Dubai,Jumeirah Lake Towers,1BR,1,2,815,Semi-Furnished,112876,9406,138.5,12,5,2025
+Dubai,Jumeirah Lake Towers,3BR,3,4,1623,Furnished,197480,16456,121.68,2,3,2024
+Dubai,Dubai Marina,3BR,3,4,1794,Furnished,269901,22491,150.45,1,8,2024
+Dubai,JVC,1BR,1,2,915,Unfurnished,114254,9521,124.87,1,8,2024
+Ajman,Al Rashidiya,Villa,5,5,4064,Furnished,77980,6498,19.19,1,8,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,704,Furnished,82460,6871,117.13,2,3,2024
+Dubai,Al Nahda,Studio,0,1,494,Semi-Furnished,38852,3237,78.65,2,6,2024
+Dubai,Dubai Marina,2BR,2,2,1352,Furnished,148730,12394,110.01,2,8,2024
+Ras Al Khaimah,RAK City Centre,2BR,2,3,1232,Unfurnished,61410,5117,49.85,2,3,2024
+Sharjah,Muwaileh,3BR,3,4,1763,Unfurnished,93311,7775,52.93,12,5,2025
+Sharjah,Al Qasimia,2BR,2,3,1344,Semi-Furnished,48412,4034,36.02,4,9,2025
+Ajman,Ajman Downtown,3BR,3,4,2063,Unfurnished,50360,4196,24.41,4,5,2024
+Dubai,Palm Jumeirah,1BR,1,1,933,Semi-Furnished,67233,5602,72.06,2,7,2023
+Abu Dhabi,Saadiyat Island,1BR,1,2,764,Furnished,86367,7197,113.05,1,7,2025
+Dubai,Deira,2BR,2,3,1333,Furnished,115339,9611,86.53,2,6,2025
+Abu Dhabi,Saadiyat Island,1BR,1,1,884,Furnished,109713,9142,124.11,1,7,2025
+Abu Dhabi,Corniche Area,3BR,3,4,2103,Furnished,240199,20016,114.22,1,4,2023
+Dubai,Jumeirah Lake Towers,2BR,2,2,1025,Semi-Furnished,90557,7546,88.35,2,9,2024
+Dubai,Deira,2BR,2,3,1260,Unfurnished,88810,7400,70.48,1,6,2023
+Dubai,Downtown Dubai,1BR,1,2,870,Furnished,83858,6988,96.39,1,6,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1295,Unfurnished,134405,11200,103.79,2,9,2025
+Sharjah,Al Nahda,1BR,1,1,656,Unfurnished,47048,3920,71.72,1,8,2023
+Ras Al Khaimah,Al Hamra,2BR,2,2,1287,Unfurnished,34377,2864,26.71,2,3,2024
+Dubai,Al Barsha,2BR,2,3,1364,Unfurnished,87365,7280,64.05,4,7,2024
+Sharjah,Al Qasimia,1BR,1,2,674,Furnished,42111,3509,62.48,12,7,2023
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,662,Semi-Furnished,71594,5966,108.15,2,6,2025
+Ras Al Khaimah,Mina Al Arab,1BR,1,2,900,Unfurnished,34253,2854,38.06,4,8,2025
+Abu Dhabi,Corniche Area,3BR,3,4,1910,Unfurnished,184779,15398,96.74,12,7,2025
+Abu Dhabi,Khalifa City,Studio,0,1,490,Furnished,58454,4871,119.29,1,3,2025
+Dubai,Jumeirah Lake Towers,3BR,3,3,2019,Unfurnished,171335,14277,84.86,2,6,2024
+Dubai,Bur Dubai,3BR,3,3,1599,Unfurnished,259544,21628,162.32,1,9,2023
+Dubai,JVC,1BR,1,2,697,Furnished,88663,7388,127.21,2,6,2024
+Ras Al Khaimah,RAK City Centre,2BR,2,2,1233,Semi-Furnished,44812,3734,36.34,4,7,2023
+Dubai,DIFC,2BR,2,3,1271,Unfurnished,170818,14234,134.4,2,4,2025
+Dubai,Bur Dubai,Studio,0,1,575,Furnished,82887,6907,144.15,2,4,2024
+Dubai,Palm Jumeirah,3BR,3,3,1862,Furnished,158589,13215,85.17,1,9,2024
+Sharjah,Al Qasimia,2BR,2,2,1480,Unfurnished,72283,6023,48.84,2,4,2023
+Dubai,Jumeirah Lake Towers,1BR,1,1,827,Semi-Furnished,58376,4864,70.59,2,9,2025
+Dubai,DIFC,Studio,0,1,596,Unfurnished,34160,2846,57.32,4,3,2023
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,749,Furnished,91083,7590,121.61,1,6,2024
+Sharjah,Al Taawun,2BR,2,3,1011,Unfurnished,68682,5723,67.93,2,4,2025
+Dubai,JVC,2BR,2,2,1318,Unfurnished,108382,9031,82.23,2,7,2025
+Dubai,Bur Dubai,Studio,0,1,383,Unfurnished,50800,4233,132.64,2,3,2024
+Dubai,Al Barsha,2BR,2,2,1056,Furnished,163538,13628,154.87,1,8,2025
+Dubai,Business Bay,3BR,3,4,1802,Unfurnished,161126,13427,89.42,1,6,2024
+Sharjah,Al Qasimia,1BR,1,2,675,Furnished,43697,3641,64.74,2,7,2024
+Abu Dhabi,Al Reem Island,Studio,0,1,359,Unfurnished,36853,3071,102.65,12,7,2023
+Dubai,Business Bay,1BR,1,2,675,Unfurnished,79373,6614,117.59,1,9,2025
+Sharjah,Al Nahda,Villa,5,5,3569,Furnished,157760,13146,44.2,4,7,2025
+Sharjah,Al Taawun,2BR,2,3,1264,Semi-Furnished,77628,6469,61.41,2,7,2024
+Dubai,Jumeirah Village Triangle,1BR,1,1,800,Semi-Furnished,68805,5733,86.01,1,7,2025
+Dubai,Dubai Marina,1BR,1,2,767,Furnished,137786,11482,179.64,2,7,2024
+Dubai,Jumeirah Lake Towers,Studio,0,1,562,Semi-Furnished,36446,3037,64.85,4,5,2024
+Dubai,Al Barsha,2BR,2,2,1166,Furnished,151803,12650,130.19,12,4,2023
+Sharjah,Al Nahda,1BR,1,1,742,Furnished,48304,4025,65.1,2,3,2024
+Abu Dhabi,Corniche Area,1BR,1,2,907,Unfurnished,72151,6012,79.55,12,9,2024
+Dubai,Jumeirah Lake Towers,Villa,5,6,3259,Unfurnished,316559,26379,97.13,4,6,2024
+Abu Dhabi,Saadiyat Island,1BR,1,2,803,Unfurnished,52459,4371,65.33,2,5,2025
+Dubai,Deira,Studio,0,1,501,Unfurnished,52425,4368,104.64,2,8,2024
+Dubai,Dubai Marina,2BR,2,3,1041,Unfurnished,174001,14500,167.15,4,5,2023
+Dubai,Bur Dubai,1BR,1,2,924,Unfurnished,117244,9770,126.89,4,5,2024
+Sharjah,Al Nahda,Studio,0,1,484,Furnished,28239,2353,58.35,1,8,2023
+Dubai,Jumeirah Lake Towers,Studio,0,1,490,Semi-Furnished,33921,2826,69.23,1,3,2023
+Abu Dhabi,Saadiyat Island,2BR,2,2,1424,Furnished,167046,13920,117.31,2,9,2025
+Abu Dhabi,Al Reem Island,3BR,3,4,1835,Unfurnished,171687,14307,93.56,12,9,2024
+Dubai,Business Bay,3BR,3,4,1769,Furnished,181718,15143,102.72,2,5,2025
+Ajman,Al Nuaimia,Villa,5,6,4835,Unfurnished,115287,9607,23.84,12,5,2024
+Sharjah,Al Taawun,Studio,0,1,554,Unfurnished,30690,2557,55.4,2,6,2025
+Dubai,DIFC,1BR,1,2,733,Furnished,89572,7464,122.2,1,5,2023
+Abu Dhabi,Corniche Area,1BR,1,1,662,Unfurnished,83044,6920,125.44,2,6,2024
+Ajman,Al Rashidiya,1BR,1,1,881,Unfurnished,25956,2163,29.46,4,7,2025
+Dubai,Business Bay,1BR,1,1,864,Unfurnished,66802,5566,77.32,2,4,2024
+Sharjah,Muwaileh,Studio,0,1,363,Furnished,18772,1564,51.71,4,9,2025
+Dubai,DIFC,2BR,2,2,1247,Furnished,100255,8354,80.4,2,7,2025
+Sharjah,Al Taawun,3BR,3,3,1861,Unfurnished,106432,8869,57.19,12,7,2024
+Dubai,Al Barsha,2BR,2,2,1325,Unfurnished,187840,15653,141.77,1,6,2025
+Sharjah,Muwaileh,1BR,1,2,839,Furnished,31775,2647,37.87,2,3,2025
+Dubai,Al Nahda,1BR,1,1,829,Furnished,127429,10619,153.71,12,3,2025
+Dubai,Al Nahda,1BR,1,1,654,Unfurnished,58925,4910,90.1,12,3,2023
+Sharjah,Al Nahda,Studio,0,1,477,Unfurnished,19626,1635,41.14,12,6,2024
+Dubai,JVC,1BR,1,2,738,Unfurnished,65807,5483,89.17,2,5,2024
+Sharjah,Muwaileh,1BR,1,1,753,Unfurnished,33559,2796,44.57,4,6,2024
+Dubai,Al Barsha,2BR,2,2,1297,Unfurnished,112399,9366,86.66,4,8,2025
+Dubai,Downtown Dubai,Studio,0,1,402,Semi-Furnished,53875,4489,134.02,1,9,2024
+Dubai,Palm Jumeirah,3BR,3,4,1609,Unfurnished,157690,13140,98.0,1,5,2023
+Abu Dhabi,Khalifa City,1BR,1,1,849,Semi-Furnished,104183,8681,122.71,1,9,2024
+Abu Dhabi,Al Reem Island,2BR,2,2,1248,Furnished,131282,10940,105.19,2,6,2024
+Dubai,Al Nahda,2BR,2,3,1080,Unfurnished,188170,15680,174.23,1,8,2023
+Abu Dhabi,Saadiyat Island,Studio,0,1,534,Furnished,43326,3610,81.13,12,7,2023
+Abu Dhabi,Saadiyat Island,2BR,2,3,1326,Semi-Furnished,106004,8833,79.94,2,9,2024
+Ras Al Khaimah,RAK City Centre,Studio,0,1,589,Unfurnished,18666,1555,31.69,12,4,2025
+Dubai,Al Barsha,2BR,2,3,1341,Furnished,133906,11158,99.86,1,8,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,693,Unfurnished,114773,9564,165.62,1,7,2025
+Sharjah,Muwaileh,3BR,3,3,1808,Furnished,96512,8042,53.38,1,3,2024
+Abu Dhabi,Al Reem Island,Studio,0,1,481,Unfurnished,28131,2344,58.48,12,7,2025
+Dubai,Al Barsha,1BR,1,2,879,Unfurnished,101052,8421,114.96,12,9,2024
+Dubai,Business Bay,Studio,0,1,422,Furnished,82900,6908,196.45,1,9,2025
+Dubai,Deira,1BR,1,1,925,Unfurnished,109567,9130,118.45,2,6,2023
+Dubai,Downtown Dubai,1BR,1,1,817,Semi-Furnished,112158,9346,137.28,12,8,2025
+Dubai,Jumeirah Village Triangle,1BR,1,1,751,Unfurnished,118565,9880,157.88,2,5,2023
+Dubai,Dubai Marina,2BR,2,3,1009,Furnished,200711,16725,198.92,2,8,2024
+Dubai,Jumeirah Village Triangle,2BR,2,3,1052,Unfurnished,186311,15525,177.1,1,6,2024
+Ras Al Khaimah,Mina Al Arab,Villa,3,3,2992,Semi-Furnished,143447,11953,47.94,2,3,2024
+Abu Dhabi,Corniche Area,2BR,2,2,1479,Furnished,166579,13881,112.63,1,8,2025
+Dubai,Al Barsha,Studio,0,1,368,Semi-Furnished,50375,4197,136.89,1,4,2025
+Ajman,Al Nuaimia,1BR,1,2,755,Furnished,28254,2354,37.42,4,9,2024
+Abu Dhabi,Saadiyat Island,1BR,1,2,938,Unfurnished,94989,7915,101.27,4,3,2025
+Dubai,Downtown Dubai,Studio,0,1,365,Furnished,81622,6801,223.62,4,9,2025
+Dubai,Deira,1BR,1,1,946,Unfurnished,91303,7608,96.51,4,4,2023
+Dubai,Al Barsha,1BR,1,2,723,Semi-Furnished,66778,5564,92.36,2,4,2024
+Dubai,Jumeirah Lake Towers,1BR,1,2,756,Furnished,127599,10633,168.78,4,9,2023
+Dubai,DIFC,1BR,1,1,700,Semi-Furnished,104391,8699,149.13,2,3,2025
+Dubai,Al Nahda,1BR,1,2,711,Semi-Furnished,89132,7427,125.36,2,9,2023
+Dubai,DIFC,1BR,1,2,812,Unfurnished,100580,8381,123.87,1,3,2024
+Dubai,Deira,Studio,0,1,424,Furnished,57188,4765,134.88,12,7,2024
+Dubai,Downtown Dubai,1BR,1,2,666,Unfurnished,89722,7476,134.72,1,8,2023
+Dubai,Jumeirah Village Triangle,3BR,3,4,2190,Furnished,286354,23862,130.76,4,4,2025
+Ajman,Al Nuaimia,1BR,1,1,882,Furnished,36091,3007,40.92,2,7,2025
+Abu Dhabi,Corniche Area,1BR,1,1,732,Unfurnished,98978,8248,135.22,2,7,2023
+Dubai,Al Nahda,1BR,1,1,744,Unfurnished,92958,7746,124.94,12,3,2023
+Dubai,Jumeirah Lake Towers,Villa,5,5,2674,Unfurnished,191217,15934,71.51,1,3,2025
+Abu Dhabi,Saadiyat Island,1BR,1,1,828,Furnished,107791,8982,130.18,4,9,2024
+Dubai,Al Nahda,2BR,2,3,1463,Unfurnished,116740,9728,79.79,2,4,2024
+Dubai,Dubai Marina,Studio,0,1,535,Unfurnished,48101,4008,89.91,4,7,2024
+Dubai,Bur Dubai,2BR,2,3,1329,Furnished,139569,11630,105.02,1,8,2025
+Dubai,Jumeirah Lake Towers,2BR,2,2,1355,Furnished,136322,11360,100.61,4,8,2025
+Dubai,Al Nahda,2BR,2,2,1386,Unfurnished,147948,12329,106.74,2,6,2023
+Dubai,Jumeirah Lake Towers,3BR,3,3,2116,Furnished,305326,25443,144.29,1,4,2025
+Dubai,JVC,2BR,2,2,1457,Furnished,147030,12252,100.91,2,3,2023
+Ajman,Al Jurf,Studio,0,1,415,Semi-Furnished,24551,2045,59.16,4,8,2025
+Dubai,Dubai Marina,1BR,1,2,766,Furnished,114008,9500,148.84,2,9,2025
+Dubai,Bur Dubai,Studio,0,1,521,Furnished,73125,6093,140.36,2,3,2024
+Sharjah,Muwaileh,Studio,0,1,366,Unfurnished,23111,1925,63.14,1,4,2025
+Dubai,Bur Dubai,2BR,2,2,1260,Semi-Furnished,93550,7795,74.25,4,8,2025
+Ras Al Khaimah,Al Nakheel,1BR,1,1,784,Unfurnished,20195,1682,25.76,1,5,2025
+Abu Dhabi,Corniche Area,Studio,0,1,564,Semi-Furnished,30070,2505,53.32,2,4,2023
+Dubai,Jumeirah Lake Towers,2BR,2,2,1271,Unfurnished,121820,10151,95.85,2,5,2025
+Abu Dhabi,Khalifa City,2BR,2,2,1283,Furnished,148726,12393,115.92,1,7,2025
+Dubai,DIFC,2BR,2,2,1335,Furnished,217962,18163,163.27,4,6,2025
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1182,Furnished,136978,11414,115.89,12,9,2024
+Abu Dhabi,Saadiyat Island,2BR,2,3,1397,Unfurnished,82758,6896,59.24,1,9,2024
+Sharjah,Al Nahda,2BR,2,2,1102,Semi-Furnished,48706,4058,44.2,12,9,2024
+Dubai,Downtown Dubai,1BR,1,2,937,Furnished,136031,11335,145.18,1,9,2024
+Dubai,Downtown Dubai,2BR,2,2,1033,Unfurnished,171173,14264,165.7,4,5,2025
+Ajman,Ajman Downtown,3BR,3,3,1733,Unfurnished,40303,3358,23.26,1,6,2025
+Abu Dhabi,Al Muroor,2BR,2,3,1008,Unfurnished,77124,6427,76.51,12,7,2023
+Dubai,DIFC,Villa,5,5,4119,Furnished,345205,28767,83.81,2,5,2023
+Dubai,Bur Dubai,1BR,1,2,664,Furnished,97713,8142,147.16,1,7,2024
+Abu Dhabi,Corniche Area,2BR,2,3,1000,Unfurnished,123795,10316,123.8,2,6,2025
+Ras Al Khaimah,RAK City Centre,3BR,3,4,1956,Unfurnished,55897,4658,28.58,1,3,2025
+Dubai,Palm Jumeirah,3BR,3,4,1467,Unfurnished,224542,18711,153.06,2,4,2024
+Ajman,Al Rashidiya,2BR,2,3,1375,Semi-Furnished,43195,3599,31.41,4,9,2025
+Dubai,Dubai Marina,2BR,2,3,1065,Unfurnished,108450,9037,101.83,2,7,2024
+Dubai,Downtown Dubai,1BR,1,1,708,Unfurnished,89890,7490,126.96,4,7,2023
+Dubai,Al Barsha,1BR,1,2,668,Unfurnished,74230,6185,111.12,12,3,2024
+Abu Dhabi,Saadiyat Island,1BR,1,1,823,Furnished,80516,6709,97.83,2,3,2024
+Sharjah,Al Nahda,Studio,0,1,406,Unfurnished,25111,2092,61.85,4,9,2024
+Dubai,Al Nahda,3BR,3,4,1893,Semi-Furnished,139316,11609,73.6,1,6,2024
+Sharjah,Al Nahda,2BR,2,3,1119,Unfurnished,61770,5147,55.2,12,7,2024
+Abu Dhabi,Al Muroor,2BR,2,3,1250,Furnished,154926,12910,123.94,2,9,2025
+Dubai,Dubai Marina,1BR,1,2,758,Semi-Furnished,121079,10089,159.73,1,5,2024
+Sharjah,Al Qasimia,3BR,3,4,1978,Furnished,68052,5671,34.4,2,5,2024
+Dubai,Bur Dubai,Studio,0,1,429,Semi-Furnished,33921,2826,79.07,2,9,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,795,Unfurnished,61573,5131,77.45,1,5,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1146,Semi-Furnished,107311,8942,93.64,1,8,2023
+Ras Al Khaimah,RAK City Centre,1BR,1,1,780,Unfurnished,31937,2661,40.94,1,3,2025
+Abu Dhabi,Saadiyat Island,2BR,2,3,1080,Furnished,118869,9905,110.06,4,3,2025
+Dubai,Bur Dubai,1BR,1,1,829,Semi-Furnished,111451,9287,134.44,1,3,2024
+Dubai,Jumeirah Village Triangle,2BR,2,3,1406,Unfurnished,100457,8371,71.45,1,8,2025
+Abu Dhabi,Khalifa City,2BR,2,2,1221,Unfurnished,84808,7067,69.46,1,8,2024
+Abu Dhabi,Corniche Area,2BR,2,3,1475,Semi-Furnished,90475,7539,61.34,2,9,2024
+Dubai,Palm Jumeirah,3BR,3,4,1982,Unfurnished,266421,22201,134.42,2,9,2023
+Dubai,Palm Jumeirah,Studio,0,1,356,Furnished,82053,6837,230.49,12,9,2024
+Dubai,Bur Dubai,Studio,0,1,374,Unfurnished,59313,4942,158.59,1,7,2023
+Dubai,Deira,2BR,2,2,1034,Furnished,202256,16854,195.61,4,6,2025
+Sharjah,Muwaileh,1BR,1,1,701,Furnished,51997,4333,74.18,2,8,2024
+Dubai,Al Barsha,1BR,1,1,664,Furnished,81020,6751,122.02,4,8,2024
+Abu Dhabi,Al Muroor,1BR,1,2,881,Furnished,61934,5161,70.3,12,9,2023
+Dubai,Downtown Dubai,Studio,0,1,591,Unfurnished,40559,3379,68.63,4,7,2025
+Dubai,Business Bay,1BR,1,2,700,Furnished,131304,10942,187.58,4,3,2023
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,3,1421,Semi-Furnished,114688,9557,80.71,12,8,2025
+Sharjah,Al Qasimia,2BR,2,2,1113,Unfurnished,66451,5537,59.7,12,7,2024
+Dubai,Downtown Dubai,Studio,0,1,527,Unfurnished,46568,3880,88.36,2,6,2024
+Abu Dhabi,Corniche Area,2BR,2,3,1082,Unfurnished,85683,7140,79.19,1,3,2024
+Abu Dhabi,Al Muroor,Studio,0,1,355,Furnished,32321,2693,91.05,4,4,2023
+Ras Al Khaimah,Al Hamra,Studio,0,1,594,Furnished,17963,1496,30.24,1,4,2025
+Ajman,Ajman Downtown,Studio,0,1,362,Furnished,24078,2006,66.51,12,3,2025
+Dubai,Deira,Villa,4,5,2895,Furnished,225961,18830,78.05,4,4,2024
+Abu Dhabi,Al Muroor,1BR,1,1,883,Unfurnished,89386,7448,101.23,12,4,2025
+Dubai,DIFC,2BR,2,3,1327,Semi-Furnished,187173,15597,141.05,4,8,2023
+Dubai,Al Nahda,2BR,2,2,1449,Unfurnished,115028,9585,79.38,2,3,2025
+Dubai,Al Nahda,3BR,3,4,1685,Furnished,197513,16459,117.22,1,8,2024
+Dubai,Jumeirah Lake Towers,Studio,0,1,590,Furnished,53151,4429,90.09,2,5,2023
+Abu Dhabi,Al Reem Island,Studio,0,1,402,Unfurnished,53622,4468,133.39,4,3,2025
+Ras Al Khaimah,Al Nakheel,Studio,0,1,593,Furnished,31886,2657,53.77,2,4,2025
+Dubai,Bur Dubai,Studio,0,1,363,Semi-Furnished,59251,4937,163.23,2,8,2024
+Abu Dhabi,Al Reem Island,Villa,4,5,3109,Semi-Furnished,260711,21725,83.86,2,9,2023
+Abu Dhabi,Corniche Area,2BR,2,2,1024,Semi-Furnished,152885,12740,149.3,4,4,2025
+Dubai,Palm Jumeirah,2BR,2,2,1487,Semi-Furnished,160097,13341,107.66,4,4,2024
+Dubai,Bur Dubai,2BR,2,2,1096,Furnished,216563,18046,197.59,12,6,2023
+Dubai,JVC,Studio,0,1,351,Semi-Furnished,61178,5098,174.3,12,8,2025
+Ajman,Al Rashidiya,Studio,0,1,537,Semi-Furnished,24246,2020,45.15,2,7,2024
+Abu Dhabi,Khalifa City,Studio,0,1,373,Unfurnished,31890,2657,85.5,1,5,2024
+Ras Al Khaimah,Mina Al Arab,Studio,0,1,559,Unfurnished,15659,1304,28.01,12,6,2025
+Dubai,JVC,1BR,1,1,677,Unfurnished,68347,5695,100.96,2,5,2024
+Dubai,Jumeirah Lake Towers,1BR,1,1,903,Furnished,135484,11290,150.04,4,5,2024
+Dubai,Al Nahda,1BR,1,2,916,Semi-Furnished,106852,8904,116.65,2,5,2025
+Dubai,Jumeirah Lake Towers,1BR,1,2,911,Unfurnished,97213,8101,106.71,1,5,2024
+Abu Dhabi,Al Reem Island,Villa,5,5,4634,Unfurnished,346437,28869,74.76,4,4,2025
+Dubai,Al Barsha,1BR,1,1,840,Furnished,78457,6538,93.4,1,3,2024
+Abu Dhabi,Al Reem Island,2BR,2,3,1461,Furnished,103700,8641,70.98,1,3,2025
+Abu Dhabi,Al Reem Island,1BR,1,1,932,Furnished,80303,6691,86.16,4,9,2025
+Dubai,Al Nahda,Studio,0,1,519,Furnished,41352,3446,79.68,1,4,2024
+Sharjah,Muwaileh,2BR,2,2,1255,Furnished,68919,5743,54.92,1,9,2024
+Dubai,DIFC,Studio,0,1,409,Furnished,80932,6744,197.88,2,8,2025
+Abu Dhabi,Al Reem Island,1BR,1,1,722,Furnished,71833,5986,99.49,2,7,2024
+Abu Dhabi,Khalifa City,2BR,2,3,1133,Unfurnished,94483,7873,83.39,2,7,2023
+Sharjah,Al Majaz,2BR,2,2,1212,Semi-Furnished,67361,5613,55.58,2,9,2024
+Dubai,Deira,2BR,2,2,1145,Furnished,125000,10416,109.17,4,8,2024
+Dubai,DIFC,Studio,0,1,540,Furnished,77280,6440,143.11,1,5,2024
+Dubai,Jumeirah Village Triangle,1BR,1,2,676,Unfurnished,107442,8953,158.94,12,9,2023
+Dubai,Jumeirah Lake Towers,Villa,3,3,4976,Furnished,346432,28869,69.62,2,9,2024
+Ajman,Al Rashidiya,2BR,2,3,1293,Semi-Furnished,57851,4820,44.74,2,8,2024
+Abu Dhabi,Saadiyat Island,3BR,3,4,1827,Furnished,246710,20559,135.04,4,3,2024
+Dubai,Deira,Studio,0,1,588,Furnished,66871,5572,113.73,2,5,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,935,Furnished,98046,8170,104.86,1,7,2024
+Ajman,Al Rashidiya,1BR,1,1,692,Semi-Furnished,25298,2108,36.56,1,9,2025
+Abu Dhabi,Corniche Area,3BR,3,4,1436,Semi-Furnished,202954,16912,141.33,12,6,2024
+Dubai,JVC,Studio,0,1,565,Furnished,51122,4260,90.48,2,8,2025
+Dubai,Deira,2BR,2,2,1383,Furnished,176666,14722,127.74,4,9,2025
+Dubai,Dubai Marina,2BR,2,3,1377,Furnished,139783,11648,101.51,4,6,2025
+Ras Al Khaimah,Al Hamra,2BR,2,2,1238,Semi-Furnished,60654,5054,48.99,12,9,2024
+Dubai,Jumeirah Lake Towers,2BR,2,3,1345,Unfurnished,151940,12661,112.97,2,8,2025
+Abu Dhabi,Khalifa City,Studio,0,1,435,Furnished,57213,4767,131.52,4,5,2025
+Dubai,Palm Jumeirah,1BR,1,2,733,Unfurnished,57822,4818,78.88,1,3,2024
+Dubai,Dubai Marina,Studio,0,1,411,Furnished,79026,6585,192.28,4,6,2025
+Dubai,Jumeirah Village Triangle,Villa,4,4,4346,Furnished,330339,27528,76.01,2,6,2023
+Dubai,Deira,Villa,5,5,3685,Unfurnished,228786,19065,62.09,2,4,2023
+Dubai,Downtown Dubai,Villa,4,5,4113,Semi-Furnished,442570,36880,107.6,1,6,2025
+Dubai,Dubai Marina,2BR,2,2,1073,Unfurnished,179825,14985,167.59,2,7,2025
+Dubai,JVC,Studio,0,1,482,Furnished,58666,4888,121.71,2,4,2023
+Dubai,Al Nahda,2BR,2,2,1012,Unfurnished,164858,13738,162.9,4,4,2025
+Dubai,Al Barsha,2BR,2,2,1367,Semi-Furnished,173429,14452,126.87,4,8,2023
+Dubai,Dubai Marina,2BR,2,3,1436,Unfurnished,90008,7500,62.68,4,7,2024
+Dubai,Palm Jumeirah,1BR,1,1,796,Furnished,82311,6859,103.41,12,3,2024
+Dubai,Al Barsha,Villa,4,5,3110,Unfurnished,470692,39224,151.35,4,9,2023
+Dubai,Downtown Dubai,1BR,1,1,658,Unfurnished,85783,7148,130.37,2,4,2025
+Dubai,Jumeirah Lake Towers,3BR,3,4,1728,Unfurnished,202597,16883,117.24,4,5,2025
+Dubai,Al Barsha,2BR,2,3,1260,Furnished,142027,11835,112.72,2,8,2024
+Ajman,Ajman Downtown,2BR,2,2,1242,Furnished,62634,5219,50.43,1,7,2024
+Dubai,Deira,1BR,1,1,745,Semi-Furnished,92111,7675,123.64,4,6,2025
+Dubai,JVC,1BR,1,1,803,Semi-Furnished,87982,7331,109.57,1,5,2023
+Dubai,Deira,Villa,4,4,3441,Furnished,504212,42017,146.53,2,8,2024
+Sharjah,Al Nahda,Studio,0,1,464,Semi-Furnished,22006,1833,47.43,4,9,2023
+Abu Dhabi,Khalifa City,Villa,5,6,2888,Furnished,263391,21949,91.2,2,7,2024
+Abu Dhabi,Corniche Area,Studio,0,1,366,Semi-Furnished,30766,2563,84.06,4,6,2024
+Dubai,Palm Jumeirah,Studio,0,1,558,Unfurnished,34105,2842,61.12,1,7,2025
+Dubai,Al Barsha,2BR,2,2,1498,Semi-Furnished,174070,14505,116.2,2,8,2024
+Dubai,Business Bay,2BR,2,3,1065,Furnished,108485,9040,101.86,1,7,2024
+Sharjah,Al Majaz,1BR,1,1,924,Furnished,37030,3085,40.08,2,9,2025
+Sharjah,Al Majaz,2BR,2,2,1342,Furnished,87220,7268,64.99,1,9,2023
+Abu Dhabi,Saadiyat Island,Studio,0,1,585,Unfurnished,58161,4846,99.42,2,4,2024
+Dubai,Downtown Dubai,Villa,3,4,4880,Furnished,522631,43552,107.1,4,4,2025
+Dubai,JVC,1BR,1,1,777,Furnished,131612,10967,169.38,1,8,2023
+Dubai,Jumeirah Lake Towers,Studio,0,1,552,Unfurnished,47668,3972,86.36,4,4,2025
+Dubai,Al Nahda,3BR,3,4,1811,Furnished,320875,26739,177.18,12,5,2023
+Ajman,Al Rashidiya,Studio,0,1,543,Semi-Furnished,21047,1753,38.76,12,6,2024
+Ajman,Al Jurf,1BR,1,2,815,Semi-Furnished,32534,2711,39.92,2,9,2023
+Dubai,JVC,Studio,0,1,599,Furnished,69293,5774,115.68,4,6,2025
+Dubai,Deira,2BR,2,2,1249,Furnished,122257,10188,97.88,1,6,2024
+Abu Dhabi,Saadiyat Island,1BR,1,1,657,Furnished,106669,8889,162.36,4,3,2024
+Sharjah,Al Qasimia,2BR,2,3,1210,Semi-Furnished,66815,5567,55.22,1,5,2024
+Dubai,Al Nahda,Villa,4,4,2886,Semi-Furnished,465416,38784,161.27,4,4,2023
+Ras Al Khaimah,Al Hamra,1BR,1,1,678,Semi-Furnished,33520,2793,49.44,1,4,2025
+Abu Dhabi,Corniche Area,Studio,0,1,542,Unfurnished,50580,4215,93.32,1,9,2023
+Dubai,Jumeirah Lake Towers,Studio,0,1,491,Furnished,60228,5019,122.66,1,6,2024
+Ras Al Khaimah,RAK City Centre,3BR,3,3,2073,Unfurnished,86076,7173,41.52,2,7,2024
+Dubai,Downtown Dubai,Studio,0,1,354,Unfurnished,49884,4157,140.92,2,4,2025
+Dubai,Downtown Dubai,1BR,1,2,720,Furnished,110086,9173,152.9,1,8,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,2,868,Furnished,114194,9516,131.56,2,6,2024
+Dubai,JVC,1BR,1,2,914,Unfurnished,92153,7679,100.82,12,9,2024
+Dubai,DIFC,1BR,1,2,685,Unfurnished,100036,8336,146.04,2,5,2025
+Abu Dhabi,Al Reem Island,Villa,5,5,3313,Furnished,332298,27691,100.3,2,6,2024
+Dubai,JVC,Studio,0,1,355,Semi-Furnished,38857,3238,109.46,1,5,2025
+Sharjah,Al Taawun,2BR,2,2,1378,Unfurnished,41376,3448,30.03,2,7,2023
+Dubai,DIFC,3BR,3,3,1755,Semi-Furnished,223556,18629,127.38,2,7,2024
+Dubai,Al Barsha,2BR,2,2,1077,Semi-Furnished,99397,8283,92.29,1,5,2025
+Abu Dhabi,Al Muroor,2BR,2,2,1311,Semi-Furnished,94568,7880,72.13,1,9,2025
+Dubai,Jumeirah Village Triangle,Studio,0,1,371,Furnished,61649,5137,166.17,4,6,2025
+Dubai,Deira,1BR,1,2,891,Unfurnished,97378,8114,109.29,1,9,2025
+Sharjah,Al Nahda,2BR,2,2,1462,Furnished,73917,6159,50.56,12,9,2024
+Abu Dhabi,Al Muroor,Villa,3,3,4153,Unfurnished,151532,12627,36.49,1,5,2023
+Abu Dhabi,Khalifa City,2BR,2,3,1210,Furnished,127474,10622,105.35,4,8,2025
+Sharjah,Al Majaz,3BR,3,4,1597,Unfurnished,62588,5215,39.19,2,7,2025
+Ajman,Al Nuaimia,1BR,1,2,718,Unfurnished,38765,3230,53.99,1,3,2025
+Ajman,Al Jurf,Villa,5,5,4984,Unfurnished,105513,8792,21.17,1,3,2024
+Dubai,Business Bay,Villa,5,6,3101,Unfurnished,324572,27047,104.67,2,9,2025
+Abu Dhabi,Mohammed Bin Zayed City,Villa,5,5,4301,Unfurnished,395398,32949,91.93,2,7,2025
+Dubai,Al Nahda,1BR,1,2,911,Unfurnished,79789,6649,87.58,1,6,2025
+Abu Dhabi,Saadiyat Island,1BR,1,2,839,Semi-Furnished,85875,7156,102.35,4,5,2024
+Ajman,Ajman Downtown,3BR,3,4,1400,Semi-Furnished,71431,5952,51.02,1,7,2025
+Sharjah,Muwaileh,2BR,2,3,1035,Furnished,89486,7457,86.46,2,8,2025
+Ajman,Al Nuaimia,2BR,2,2,1454,Unfurnished,34265,2855,23.57,1,7,2025
+Abu Dhabi,Saadiyat Island,3BR,3,3,1701,Furnished,180946,15078,106.38,1,4,2025
+Abu Dhabi,Al Muroor,Studio,0,1,402,Furnished,59088,4924,146.99,12,5,2024
+Dubai,DIFC,1BR,1,2,703,Furnished,66617,5551,94.76,2,6,2024
+Dubai,JVC,Studio,0,1,485,Semi-Furnished,60034,5002,123.78,1,9,2023
+Dubai,DIFC,Studio,0,1,401,Unfurnished,60305,5025,150.39,4,3,2024
+Sharjah,Al Qasimia,Studio,0,1,383,Semi-Furnished,22554,1879,58.89,4,3,2023
+Dubai,JVC,3BR,3,3,2047,Unfurnished,239211,19934,116.86,2,5,2024
+Dubai,Al Barsha,Studio,0,1,561,Semi-Furnished,68559,5713,122.21,1,6,2023
+Dubai,Dubai Marina,3BR,3,3,2103,Furnished,279524,23293,132.92,1,6,2025
+Dubai,Palm Jumeirah,3BR,3,3,1993,Unfurnished,174345,14528,87.48,12,9,2024
+Dubai,Dubai Marina,2BR,2,3,1049,Semi-Furnished,184119,15343,175.52,1,4,2025
+Dubai,Business Bay,Studio,0,1,431,Unfurnished,43548,3629,101.04,2,4,2024
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,903,Unfurnished,81971,6830,90.78,2,5,2024
+Dubai,Al Barsha,Villa,5,6,4678,Unfurnished,234486,19540,50.13,12,3,2024
+Dubai,Al Nahda,3BR,3,3,2097,Semi-Furnished,263343,21945,125.58,4,9,2024
+Dubai,Al Barsha,2BR,2,2,1192,Semi-Furnished,127443,10620,106.92,2,9,2024
+Abu Dhabi,Corniche Area,1BR,1,2,708,Furnished,95279,7939,134.57,2,3,2023
+Abu Dhabi,Saadiyat Island,1BR,1,1,946,Furnished,92601,7716,97.89,2,3,2024
+Ajman,Al Jurf,1BR,1,2,713,Semi-Furnished,39751,3312,55.75,12,4,2024
+Abu Dhabi,Corniche Area,2BR,2,2,1247,Unfurnished,82532,6877,66.18,1,7,2025
+Dubai,JVC,2BR,2,3,1403,Furnished,167096,13924,119.1,1,9,2025
+Abu Dhabi,Al Reem Island,1BR,1,1,666,Unfurnished,75755,6312,113.75,1,4,2024
+Sharjah,Muwaileh,Studio,0,1,428,Semi-Furnished,33157,2763,77.47,12,7,2023
+Sharjah,Al Nahda,2BR,2,2,1014,Unfurnished,77646,6470,76.57,12,9,2024
+Abu Dhabi,Saadiyat Island,1BR,1,1,806,Semi-Furnished,62357,5196,77.37,2,5,2024
+Abu Dhabi,Al Reem Island,Studio,0,1,413,Furnished,52680,4390,127.55,4,6,2025
+Dubai,Jumeirah Lake Towers,2BR,2,2,1249,Semi-Furnished,118462,9871,94.85,1,5,2024
+Ajman,Al Nuaimia,1BR,1,1,813,Furnished,24014,2001,29.54,4,4,2025
+Dubai,Downtown Dubai,Studio,0,1,471,Unfurnished,42033,3502,89.24,12,9,2024
+Dubai,Al Barsha,Studio,0,1,573,Semi-Furnished,76077,6339,132.77,2,6,2024
+Abu Dhabi,Khalifa City,2BR,2,2,1457,Furnished,97170,8097,66.69,2,6,2024
+Dubai,Al Barsha,Villa,5,5,3706,Unfurnished,405648,33804,109.46,4,8,2025
+Abu Dhabi,Mohammed Bin Zayed City,1BR,1,1,760,Furnished,103227,8602,135.82,12,7,2024
+Dubai,Jumeirah Lake Towers,3BR,3,3,1838,Unfurnished,229074,19089,124.63,2,4,2025
+Abu Dhabi,Al Muroor,1BR,1,1,899,Semi-Furnished,103708,8642,115.36,1,6,2025
+Dubai,Jumeirah Lake Towers,1BR,1,2,718,Furnished,100792,8399,140.38,1,6,2025
+Sharjah,Al Qasimia,2BR,2,3,1368,Furnished,67368,5614,49.25,2,5,2025
+Dubai,Jumeirah Village Triangle,Studio,0,1,453,Unfurnished,63668,5305,140.55,2,5,2023
+Sharjah,Muwaileh,1BR,1,2,839,Unfurnished,40133,3344,47.83,1,9,2023
+Dubai,Jumeirah Village Triangle,3BR,3,4,1936,Semi-Furnished,233308,19442,120.51,2,7,2023
+Dubai,Bur Dubai,1BR,1,2,785,Unfurnished,69735,5811,88.83,4,5,2025
+Dubai,DIFC,3BR,3,4,1431,Unfurnished,257781,21481,180.14,12,5,2024
+Dubai,Jumeirah Lake Towers,1BR,1,1,763,Unfurnished,69755,5812,91.42,2,8,2024
+Ras Al Khaimah,Al Nakheel,2BR,2,2,1372,Semi-Furnished,44973,3747,32.78,12,9,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1050,Furnished,164407,13700,156.58,1,8,2023
+Dubai,Dubai Marina,1BR,1,1,663,Furnished,79716,6643,120.24,2,5,2023
+Dubai,Jumeirah Lake Towers,Studio,0,1,433,Unfurnished,64094,5341,148.02,1,8,2025
+Abu Dhabi,Al Muroor,1BR,1,2,921,Furnished,110962,9246,120.48,1,6,2025
+Dubai,JVC,1BR,1,1,949,Semi-Furnished,82973,6914,87.43,1,4,2025
+Dubai,Bur Dubai,2BR,2,3,1406,Semi-Furnished,172715,14392,122.84,1,5,2023
+Abu Dhabi,Al Reem Island,1BR,1,2,704,Unfurnished,71196,5933,101.13,1,7,2024
+Dubai,Business Bay,3BR,3,3,1580,Furnished,165923,13826,105.01,2,9,2023
+Dubai,Jumeirah Village Triangle,Studio,0,1,562,Unfurnished,54483,4540,96.94,1,6,2024
+Sharjah,Al Qasimia,3BR,3,3,2122,Unfurnished,98773,8231,46.55,4,6,2024
+Dubai,Downtown Dubai,Studio,0,1,509,Furnished,40302,3358,79.18,4,6,2023
+Abu Dhabi,Khalifa City,Villa,3,4,3589,Semi-Furnished,184704,15392,51.46,4,8,2025
+Sharjah,Al Nahda,2BR,2,2,1273,Unfurnished,48783,4065,38.32,1,5,2025
+Dubai,Business Bay,1BR,1,2,903,Semi-Furnished,106006,8833,117.39,2,4,2024
+Dubai,Dubai Marina,1BR,1,1,757,Unfurnished,107499,8958,142.01,4,3,2025
+Abu Dhabi,Al Reem Island,1BR,1,1,663,Semi-Furnished,75999,6333,114.63,12,3,2024
+Dubai,Jumeirah Lake Towers,1BR,1,2,869,Unfurnished,107092,8924,123.24,12,7,2024
+Dubai,Palm Jumeirah,2BR,2,2,1069,Unfurnished,128491,10707,120.2,2,9,2025
+Abu Dhabi,Mohammed Bin Zayed City,3BR,3,4,2070,Furnished,138762,11563,67.03,2,5,2024
+Sharjah,Al Qasimia,3BR,3,3,1854,Furnished,108934,9077,58.76,2,9,2025
+Sharjah,Al Taawun,2BR,2,2,1006,Furnished,59943,4995,59.59,1,7,2025
+Dubai,Al Barsha,2BR,2,3,1175,Unfurnished,165206,13767,140.6,4,9,2024
+Dubai,Jumeirah Lake Towers,Villa,4,5,2512,Unfurnished,189907,15825,75.6,4,8,2025
+Ajman,Al Rashidiya,Studio,0,1,381,Semi-Furnished,29298,2441,76.9,2,7,2025
+Abu Dhabi,Corniche Area,Villa,5,6,4316,Furnished,365534,30461,84.69,2,3,2023
+Abu Dhabi,Khalifa City,3BR,3,4,2116,Furnished,166731,13894,78.8,12,9,2025
+Ras Al Khaimah,Al Hamra,1BR,1,1,737,Unfurnished,21825,1818,29.61,4,9,2023
+Dubai,JVC,1BR,1,1,912,Unfurnished,110811,9234,121.5,2,4,2023
+Dubai,Business Bay,1BR,1,1,863,Semi-Furnished,123792,10316,143.44,12,8,2023
+Abu Dhabi,Saadiyat Island,Studio,0,1,536,Furnished,68182,5681,127.21,1,6,2025
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,3,1477,Semi-Furnished,138890,11574,94.04,1,8,2024
+Dubai,Business Bay,1BR,1,2,656,Unfurnished,61360,5113,93.54,4,7,2024
+Dubai,Jumeirah Lake Towers,Studio,0,1,440,Furnished,49704,4142,112.96,2,6,2025
+Dubai,Bur Dubai,Studio,0,1,397,Furnished,64606,5383,162.74,4,5,2023
+Sharjah,Al Taawun,1BR,1,2,936,Unfurnished,49883,4156,53.29,1,7,2025
+Abu Dhabi,Mohammed Bin Zayed City,3BR,3,3,1507,Unfurnished,160775,13397,106.69,4,3,2025
+Sharjah,Muwaileh,1BR,1,1,847,Unfurnished,49970,4164,59.0,1,7,2025
+Dubai,JVC,Studio,0,1,410,Unfurnished,72711,6059,177.34,4,3,2025
+Ajman,Al Nuaimia,Studio,0,1,362,Semi-Furnished,15840,1320,43.76,12,8,2023
+Dubai,DIFC,Villa,3,3,4486,Semi-Furnished,231593,19299,51.63,1,5,2025
+Dubai,JVC,3BR,3,4,1570,Semi-Furnished,182294,15191,116.11,4,4,2025
+Dubai,Jumeirah Village Triangle,2BR,2,3,1129,Semi-Furnished,135594,11299,120.1,4,4,2024
+Sharjah,Muwaileh,1BR,1,1,844,Unfurnished,36789,3065,43.59,12,3,2025
+Dubai,Al Nahda,Studio,0,1,564,Unfurnished,42306,3525,75.01,2,7,2024
+Sharjah,Muwaileh,Studio,0,1,598,Semi-Furnished,20378,1698,34.08,2,4,2023
+Ajman,Al Rashidiya,2BR,2,3,1443,Unfurnished,34966,2913,24.23,2,8,2023
+Dubai,Business Bay,Studio,0,1,462,Furnished,41004,3417,88.75,2,4,2024
+Abu Dhabi,Mohammed Bin Zayed City,Villa,3,3,3958,Unfurnished,317806,26483,80.29,1,6,2025
+Abu Dhabi,Saadiyat Island,Studio,0,1,366,Unfurnished,45897,3824,125.4,4,4,2024
+Dubai,Deira,Studio,0,1,358,Unfurnished,59188,4932,165.33,4,4,2025
+Abu Dhabi,Al Reem Island,Studio,0,1,385,Semi-Furnished,57768,4814,150.05,1,4,2024
+Ras Al Khaimah,Mina Al Arab,2BR,2,2,1291,Semi-Furnished,57873,4822,44.83,1,4,2024
+Dubai,Jumeirah Village Triangle,2BR,2,2,1120,Semi-Furnished,106349,8862,94.95,2,5,2024
+Sharjah,Muwaileh,3BR,3,3,1624,Semi-Furnished,107752,8979,66.35,1,5,2024
+Abu Dhabi,Saadiyat Island,2BR,2,2,1065,Furnished,131664,10972,123.63,4,5,2025
+Abu Dhabi,Corniche Area,Studio,0,1,487,Unfurnished,54504,4542,111.92,2,3,2023
+Dubai,Palm Jumeirah,Villa,3,4,3081,Unfurnished,216368,18030,70.23,1,9,2024
+Sharjah,Al Majaz,Studio,0,1,396,Unfurnished,30030,2502,75.83,2,8,2023
+Ajman,Al Rashidiya,1BR,1,1,921,Unfurnished,34444,2870,37.4,2,8,2024
+Dubai,Palm Jumeirah,3BR,3,4,1458,Semi-Furnished,166117,13843,113.93,2,9,2023
+Sharjah,Al Qasimia,2BR,2,2,1292,Unfurnished,42674,3556,33.03,2,7,2025
+Sharjah,Al Qasimia,Studio,0,1,483,Furnished,27018,2251,55.94,12,6,2024
+Ajman,Al Nuaimia,3BR,3,3,2146,Semi-Furnished,60949,5079,28.4,12,6,2023
+Sharjah,Al Nahda,3BR,3,3,1706,Semi-Furnished,102237,8519,59.93,12,4,2024
+Ras Al Khaimah,Al Nakheel,2BR,2,3,1473,Furnished,68062,5671,46.21,1,8,2024
+Dubai,Palm Jumeirah,Studio,0,1,485,Unfurnished,34064,2838,70.24,2,8,2024
+Dubai,Deira,Studio,0,1,409,Unfurnished,41560,3463,101.61,4,3,2025
+Dubai,DIFC,Villa,5,5,2628,Semi-Furnished,230398,19199,87.67,4,9,2024
+Sharjah,Al Qasimia,2BR,2,3,1277,Unfurnished,55583,4631,43.53,1,9,2024
+Ras Al Khaimah,Mina Al Arab,2BR,2,2,1092,Unfurnished,36470,3039,33.4,2,9,2023
+Dubai,Jumeirah Lake Towers,3BR,3,4,1506,Semi-Furnished,199823,16651,132.68,2,9,2025
+Abu Dhabi,Corniche Area,1BR,1,2,816,Furnished,80355,6696,98.47,2,8,2024
+Ajman,Al Nuaimia,1BR,1,1,716,Semi-Furnished,27085,2257,37.83,2,4,2024
+Ras Al Khaimah,Mina Al Arab,Studio,0,1,524,Furnished,21747,1812,41.5,12,4,2025
+Dubai,Deira,1BR,1,1,927,Furnished,130727,10893,141.02,2,8,2024
+Dubai,Jumeirah Village Triangle,Studio,0,1,500,Unfurnished,46012,3834,92.02,12,9,2024
+Dubai,Palm Jumeirah,2BR,2,3,1018,Furnished,120201,10016,118.08,2,7,2025
+Ras Al Khaimah,RAK City Centre,3BR,3,4,1400,Unfurnished,84230,7019,60.16,1,9,2024
+Ras Al Khaimah,Mina Al Arab,1BR,1,2,904,Semi-Furnished,22295,1857,24.66,4,5,2025
+Dubai,Jumeirah Village Triangle,Studio,0,1,531,Semi-Furnished,38045,3170,71.65,1,9,2025
+Sharjah,Al Nahda,2BR,2,3,1330,Semi-Furnished,79504,6625,59.78,1,9,2024
+Dubai,Dubai Marina,Studio,0,1,370,Semi-Furnished,46836,3903,126.58,1,6,2025
+Ajman,Al Rashidiya,2BR,2,3,1352,Unfurnished,39123,3260,28.94,2,4,2023
+Dubai,Palm Jumeirah,1BR,1,2,778,Furnished,119543,9961,153.65,4,3,2025
+Ajman,Al Jurf,2BR,2,3,1188,Semi-Furnished,45973,3831,38.7,1,9,2023
+Abu Dhabi,Al Reem Island,2BR,2,2,1251,Semi-Furnished,87335,7277,69.81,12,5,2024
+Ras Al Khaimah,Mina Al Arab,2BR,2,2,1331,Unfurnished,44835,3736,33.69,12,5,2023
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,3,1472,Unfurnished,123988,10332,84.23,2,3,2025
+Abu Dhabi,Saadiyat Island,1BR,1,2,763,Semi-Furnished,78060,6505,102.31,1,3,2024
+Ras Al Khaimah,RAK City Centre,1BR,1,2,878,Furnished,36808,3067,41.92,1,9,2024
+Abu Dhabi,Al Muroor,Studio,0,1,578,Semi-Furnished,46334,3861,80.16,4,4,2024
+Dubai,Downtown Dubai,2BR,2,2,1163,Unfurnished,171623,14301,147.57,12,4,2024
+Ras Al Khaimah,Mina Al Arab,3BR,3,4,2029,Unfurnished,85790,7149,42.28,1,3,2024
+Abu Dhabi,Al Reem Island,2BR,2,3,1284,Unfurnished,88149,7345,68.65,1,8,2025
+Dubai,Palm Jumeirah,1BR,1,2,880,Semi-Furnished,103326,8610,117.42,2,6,2024
+Dubai,Downtown Dubai,2BR,2,3,1252,Semi-Furnished,169589,14132,135.45,4,6,2025
+Dubai,JVC,2BR,2,3,1152,Furnished,170523,14210,148.02,4,6,2025
+Dubai,Deira,1BR,1,2,665,Unfurnished,112278,9356,168.84,1,7,2025
+Dubai,Business Bay,1BR,1,1,830,Furnished,72262,6021,87.06,2,9,2025
+Ras Al Khaimah,RAK City Centre,1BR,1,2,900,Furnished,46465,3872,51.63,4,4,2023
+Ras Al Khaimah,Al Hamra,1BR,1,2,690,Furnished,37545,3128,54.41,1,8,2024
+Abu Dhabi,Mohammed Bin Zayed City,2BR,2,2,1172,Furnished,149046,12420,127.17,2,8,2024
+Dubai,Deira,1BR,1,2,872,Unfurnished,64752,5396,74.26,1,7,2024
+Abu Dhabi,Saadiyat Island,2BR,2,2,1488,Unfurnished,119713,9976,80.45,4,5,2024
+Dubai,Business Bay,2BR,2,3,1307,Unfurnished,147402,12283,112.78,2,3,2024
+Dubai,Dubai Marina,Villa,5,5,3414,Furnished,241747,20145,70.81,1,7,2024
+Abu Dhabi,Corniche Area,Studio,0,1,569,Furnished,43870,3655,77.1,1,7,2023
+Sharjah,Muwaileh,Villa,5,5,4717,Semi-Furnished,163459,13621,34.65,1,4,2023
+Dubai,Jumeirah Village Triangle,2BR,2,3,1114,Unfurnished,179583,14965,161.21,4,6,2024
+Dubai,Dubai Marina,2BR,2,2,1435,Semi-Furnished,134159,11179,93.49,1,8,2023
+Dubai,Palm Jumeirah,3BR,3,4,1807,Unfurnished,141251,11770,78.17,2,4,2025
+Abu Dhabi,Al Muroor,1BR,1,1,650,Furnished,97536,8128,150.06,2,5,2023
+Dubai,JVC,Studio,0,1,571,Unfurnished,59946,4995,104.98,4,9,2025
+Abu Dhabi,Al Muroor,Villa,5,5,4624,Furnished,271279,22606,58.67,1,4,2023
+Sharjah,Al Majaz,2BR,2,3,1436,Furnished,67555,5629,47.04,4,5,2024
+Ajman,Ajman Downtown,1BR,1,2,816,Unfurnished,37763,3146,46.28,1,8,2024
+Sharjah,Al Taawun,2BR,2,3,1180,Furnished,71455,5954,60.56,1,3,2024
+Dubai,Al Barsha,2BR,2,3,1244,Semi-Furnished,100116,8343,80.48,2,9,2025
+Dubai,JVC,2BR,2,3,1109,Furnished,183855,15321,165.78,4,8,2025
+Dubai,Downtown Dubai,3BR,3,4,2123,Furnished,258510,21542,121.77,1,3,2023
+Sharjah,Al Taawun,Studio,0,1,399,Semi-Furnished,31754,2646,79.58,1,6,2023
+Dubai,Jumeirah Lake Towers,Studio,0,1,595,Furnished,37276,3106,62.65,2,3,2023
+Dubai,DIFC,3BR,3,3,1639,Semi-Furnished,248392,20699,151.55,4,7,2024
+Sharjah,Al Taawun,2BR,2,2,1470,Unfurnished,64930,5410,44.17,2,6,2024
+Abu Dhabi,Mohammed Bin Zayed City,Villa,4,5,3786,Furnished,382381,31865,101.0,2,4,2024
+Abu Dhabi,Saadiyat Island,1BR,1,1,744,Furnished,103359,8613,138.92,1,5,2025
+Abu Dhabi,Al Muroor,3BR,3,4,1791,Semi-Furnished,129088,10757,72.08,2,6,2024
+Dubai,Bur Dubai,2BR,2,2,1011,Unfurnished,132027,11002,130.59,4,4,2024
+Abu Dhabi,Saadiyat Island,2BR,2,3,1433,Furnished,103741,8645,72.39,1,9,2025
+Dubai,Deira,Studio,0,1,498,Furnished,60079,5006,120.64,4,5,2025
+Dubai,Downtown Dubai,2BR,2,2,1116,Furnished,111122,9260,99.57,12,7,2024
+Sharjah,Al Majaz,1BR,1,1,746,Furnished,38025,3168,50.97,4,4,2025
+Sharjah,Muwaileh,1BR,1,2,766,Unfurnished,35293,2941,46.07,1,6,2023
+Dubai,Deira,Studio,0,1,398,Semi-Furnished,42114,3509,105.81,1,9,2024
+Dubai,Bur Dubai,3BR,3,4,2107,Semi-Furnished,154023,12835,73.1,1,7,2024
+Abu Dhabi,Al Muroor,1BR,1,1,855,Furnished,85838,7153,100.4,2,6,2023
+Dubai,JVC,3BR,3,3,2156,Unfurnished,217087,18090,100.69,2,4,2025
+Dubai,Jumeirah Village Triangle,3BR,3,4,1506,Furnished,233214,19434,154.86,1,9,2024
+Dubai,Downtown Dubai,2BR,2,3,1060,Semi-Furnished,169777,14148,160.17,2,6,2024
+Abu Dhabi,Corniche Area,2BR,2,2,1440,Furnished,138042,11503,95.86,2,6,2023
+Abu Dhabi,Al Reem Island,3BR,3,4,1915,Furnished,150804,12567,78.75,12,6,2024
+Dubai,DIFC,1BR,1,1,668,Unfurnished,95222,7935,142.55,1,4,2024
+Ras Al Khaimah,Al Hamra,1BR,1,2,652,Unfurnished,26387,2198,40.47,1,7,2023
+Sharjah,Al Nahda,Studio,0,1,583,Semi-Furnished,23658,1971,40.58,1,8,2025
+Abu Dhabi,Khalifa City,1BR,1,1,868,Furnished,110267,9188,127.04,2,8,2024
+Sharjah,Al Qasimia,Studio,0,1,401,Unfurnished,22205,1850,55.37,2,9,2023
+Sharjah,Al Majaz,1BR,1,1,705,Furnished,40729,3394,57.77,2,4,2023
+Ajman,Al Jurf,2BR,2,2,1014,Unfurnished,47352,3946,46.7,2,6,2024
+Dubai,Al Barsha,2BR,2,2,1363,Unfurnished,100839,8403,73.98,12,9,2023
+Ajman,Al Nuaimia,1BR,1,2,753,Furnished,39336,3278,52.24,1,4,2024
+Dubai,Jumeirah Village Triangle,2BR,2,2,1360,Semi-Furnished,140437,11703,103.26,2,6,2025
+Abu Dhabi,Mohammed Bin Zayed City,Studio,0,1,462,Furnished,54270,4522,117.47,1,6,2023
+Dubai,Al Barsha,3BR,3,3,1840,Semi-Furnished,161655,13471,87.86,12,5,2024
+Dubai,Business Bay,Studio,0,1,383,Unfurnished,60704,5058,158.5,2,6,2023
+Dubai,Downtown Dubai,Villa,4,5,3899,Semi-Furnished,278362,23196,71.39,12,5,2025
+Dubai,Deira,Studio,0,1,585,Unfurnished,64259,5354,109.84,12,5,2024
+Dubai,Deira,1BR,1,1,795,Semi-Furnished,120108,10009,151.08,1,4,2025
+Dubai,Jumeirah Lake Towers,1BR,1,1,704,Furnished,81982,6831,116.45,1,8,2024
+Dubai,Business Bay,1BR,1,1,795,Furnished,121668,10139,153.04,2,5,2024
+Ras Al Khaimah,Al Nakheel,3BR,3,4,1670,Unfurnished,60875,5072,36.45,1,8,2023
+Ajman,Ajman Downtown,2BR,2,3,1082,Furnished,52132,4344,48.18,2,6,2023
+Dubai,JVC,Studio,0,1,567,Semi-Furnished,49348,4112,87.03,2,8,2025
+Ajman,Al Nuaimia,2BR,2,3,1343,Semi-Furnished,60436,5036,45.0,2,7,2023
+Sharjah,Al Majaz,2BR,2,2,1345,Furnished,60953,5079,45.32,1,7,2024
